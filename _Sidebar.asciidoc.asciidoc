@@ -4,32 +4,31 @@
 . link:./subitem1[Subitem 1]
 . link:./subitem2[Subitem 2]
 ====
-.wp1-project-management
+.WP1 (Project Management)
 [%collapsible]
 ====
 . link:./subitem3[Subitem 3]
 . link:./subitem4[Subitem 4]
 ====
-.wp2-digital-travel-credentials-usecase
+.WP2 (Digital Travel Credentials Usecase)
 [%collapsible]
 ====
 . link:./subitem5[Subitem 5]
 . link:./subitem6[Subitem 6]
 ====
-
-.wp3-wallet-applications-pdi-odi
+.WP3 Wallet Applications and PDI/ODI
 [%collapsible]
 ====
 . link:./subitem7[Subitem 7]
 . link:./subitem8[Subitem 8]
 ====
-.wp4-interop-n-infrastructure
+.WP4 (Interop and Infrastructure)
 [%collapsible]
 ====
 . link:./subitem9[Subitem 9]
 . link:./subitem10[Subitem 10]
 ====
-.wp4-dissemination--n-infrastructure
+.WP5 (Dissemination, Communication and Exploitation)
 [%collapsible]
 ====
 . link:./subitem11[Subitem 11]
