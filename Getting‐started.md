@@ -1,0 +1,1 @@
+You can get started with EWC in this page. This page explains the EWC wiki structure
