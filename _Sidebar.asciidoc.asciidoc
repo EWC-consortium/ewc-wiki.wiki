@@ -13,25 +13,25 @@
 .wp2-digital-travel-credentials-usecase
 [%collapsible]
 ====
-. link:./subitem3[Subitem 5]
-. link:./subitem4[Subitem 6]
+. link:./subitem5[Subitem 5]
+. link:./subitem6[Subitem 6]
 ====
 
 .wp3-wallet-applications-pdi-odi
 [%collapsible]
 ====
-. link:./subitem3[Subitem 7]
-. link:./subitem4[Subitem 8]
+. link:./subitem7[Subitem 7]
+. link:./subitem8[Subitem 8]
 ====
 .wp4-interop-n-infrastructure
 [%collapsible]
 ====
-. link:./subitem3[Subitem 9]
-. link:./subitem4[Subitem 10]
+. link:./subitem9[Subitem 9]
+. link:./subitem10[Subitem 10]
 ====
 .wp4-dissemination--n-infrastructure
 [%collapsible]
 ====
-. link:./subitem3[Subitem 11]
-. link:./subitem4[Subitem 12]
+. link:./subitem11[Subitem 11]
+. link:./subitem12[Subitem 12]
 ====
