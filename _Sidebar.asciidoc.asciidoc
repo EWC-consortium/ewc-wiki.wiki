@@ -28,7 +28,7 @@
 . link:./subitem9[Subitem 9]
 . link:./subitem10[Subitem 10]
 ====
-.WP5 (Dissemination, Communication and Exploitation)
+.WP5 (Dissemination)
 [%collapsible]
 ====
 . link:./subitem11[Subitem 11]
