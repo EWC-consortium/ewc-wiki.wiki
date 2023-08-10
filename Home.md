@@ -1,11 +1,15 @@
 Welcome to the EWC wiki pages.
 
-The EUDI Wallet Consortium stands at the forefront of technological innovation, ushering in a new era of secure and convenient digital transactions. Comprising a collaborative alliance of leading financial institutions, technology experts, and blockchain visionaries, the consortium is dedicated to advancing the landscape of digital wallets and enhancing the way we manage, store, and exchange value in the modern world.
+![ewc-logo](https://github.com/EWC-consortium/ewc/assets/455274/a15090e4-e8e9-45bf-a838-76d7ecfd4fcc)
 
-As the digital economy continues to evolve, the need for streamlined and secure financial solutions has never been more critical. The EUDI Wallet Consortium addresses this need by pooling together the collective expertise of its members to develop cutting-edge technologies, standards, and best practices in the realm of digital wallets. With a shared commitment to security, interoperability, and user-centric design, the consortium strives to create an ecosystem where individuals and businesses can seamlessly navigate the complexities of digital finance.
+The EU Digital Identity Wallet Consortium, known as EUDI Wallet Consortium (EWC), is a collaborative initiative led by Sweden in partnership with 18 other EU Member States and Ukraine. Comprising more than 15 public administrations and over 40 private entities, the consortium is at the forefront of pioneering advancements in digital identity and secure transactions within the European Union.
 
-Through a multidisciplinary approach, the EUDI Wallet Consortium fosters an environment of collaboration, research, and innovation. By leveraging the potential of blockchain technology, cryptography, and advanced authentication methods, the consortium seeks to establish the gold standard for digital wallets, ensuring that users can trust in the integrity and confidentiality of their financial transactions.
+The primary objective of the EWC is to enhance the digital identity landscape by testing and implementing innovative solutions for various use-cases. These include:
 
-This wiki page serves as a comprehensive resource to explore the mission, achievements, and ongoing projects of the EUDI Wallet Consortium. Discover how the consortium is shaping the future of digital finance, empowering individuals and businesses alike to embrace the possibilities of a cashless and interconnected world. Join us on this transformative journey as we redefine the way we perceive, utilize, and secure digital assets.
+* Storage and Display of Digital Travel Credentials: The consortium is actively engaged in exploring ways to securely store and display digital travel credentials, revolutionizing the way individuals manage their travel-related documents.
 
-For more information about the EUDI Wallet Consortium and its endeavours, please visit the official website: [EUDI Wallet Consortium](https://eudiwalletconsortium.org/).
+* Organization of Digital Wallets: EWC is dedicated to streamlining the organization and accessibility of digital wallets, providing individuals with a seamless and user-friendly experience when managing their digital assets.
+
+* Organization of Payments: With a focus on financial innovation, the consortium is researching methods to optimize the organization and security of digital payments, contributing to the evolution of modern payment systems.
+
+For those interested in learning more about the EUDI Wallet Consortium and its groundbreaking initiatives, additional information and contact details can be found on the [EUDI Wallet Consortium](https://eudiwalletconsortium.org/) official website.
