@@ -1,12 +1,37 @@
-.Main 1
+.Home
 [%collapsible]
 ====
 . link:./subitem1[Subitem 1]
 . link:./subitem2[Subitem 2]
 ====
-.Main 2
+.wp1-project-management
 [%collapsible]
 ====
 . link:./subitem3[Subitem 3]
 . link:./subitem4[Subitem 4]
+====
+.wp2-digital-travel-credentials-usecase
+[%collapsible]
+====
+. link:./subitem3[Subitem 5]
+. link:./subitem4[Subitem 6]
+====
+
+.wp3-wallet-applications-pdi-odi
+[%collapsible]
+====
+. link:./subitem3[Subitem 7]
+. link:./subitem4[Subitem 8]
+====
+.wp4-interop-n-infrastructure
+[%collapsible]
+====
+. link:./subitem3[Subitem 9]
+. link:./subitem4[Subitem 10]
+====
+.wp4-dissemination--n-infrastructure
+[%collapsible]
+====
+. link:./subitem3[Subitem 11]
+. link:./subitem4[Subitem 12]
 ====
