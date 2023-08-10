@@ -2,7 +2,7 @@ Welcome to the EWC wiki pages.
 
 ![ewc-logo](https://github.com/EWC-consortium/ewc/assets/455274/a15090e4-e8e9-45bf-a838-76d7ecfd4fcc)
 
-The EU Digital Identity Wallet Consortium, known as EUDI Wallet Consortium (EWC), is a collaborative initiative led by Sweden in partnership with 18 other EU Member States and Ukraine. Comprising more than 15 public administrations and over 40 private entities, the consortium is at the forefront of pioneering advancements in digital identity and secure transactions within the European Union.
+The EU Digital Identity Wallet Consortium (EWC), is a collaborative initiative led by Sweden in partnership with 18 other EU Member States and Ukraine. Comprising more than 15 public administrations and over 40 private entities, the consortium is at the forefront of pioneering advancements in digital identity and secure transactions within the European Union.
 
 The primary objective of the EWC is to enhance the digital identity landscape by testing and implementing innovative solutions for various use-cases. These include:
 
