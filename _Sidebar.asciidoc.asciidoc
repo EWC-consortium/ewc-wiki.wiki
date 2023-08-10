@@ -16,7 +16,7 @@
 . link:./subitem5[Subitem 5]
 . link:./subitem6[Subitem 6]
 ====
-.WP3 Wallet Applications and PDI/ODI
+.WP3 (Wallet Applications and PDI/ODI)
 [%collapsible]
 ====
 . link:./subitem7[Subitem 7]
