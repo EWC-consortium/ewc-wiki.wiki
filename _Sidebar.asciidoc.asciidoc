@@ -25,7 +25,7 @@
 .WP4 (Interop and Infrastructure)
 [%collapsible]
 ====
-. link:./subitem9[Subitem 9]
+. link:./Esther‐Lal‐Test[Esther‐Lal‐Test]
 . link:./subitem10[Subitem 10]
 ====
 .WP5 (Dissemination)
