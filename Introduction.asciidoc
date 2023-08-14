@@ -73,8 +73,17 @@ Lal Chandran - lal@igrant.io
 === Description
 We will set up a continuous environment for testing and demonstrating interoperability & security. This will contain shared infrastructure support and reusable building blocks, including open-source components. +
 This task is split into different focus areas: +
-Common or Shared Services +
-Reference Implementations and Re-Usable Building Blocks +
-Testing & Piloting +
+Connectivity / Interop Testing  +
+Piloting + 
+Shared DLT Infrastructure +  
+Tools and building blocks +
+Trust lists +
+Reference Wallet 
 
 === Deliverables and Milestones
+Month 4: D4.9 Roadmap on deployment, test environment and reusable components - First version of the deployment roadmap. +
+Month 4: MS17 Deployment roadmap - First version of D4.9 (the deployment roadmap) submitted +
+Month 4: D4.10 Shared network infrastructure available. - A shared identity network infrastructure based on distributed ledger technology, required to anchor W3C DIDs, endpoints and other features to support organisational wallets. +
+Month 18: D4.11 Test environment supporting all scenarios across the Digital Travel Credentials Use Case - Test environment supporting all phases of deployment (a.o. interoperability testing, end-user piloting) for all use case scenarios in our project.
+
+
