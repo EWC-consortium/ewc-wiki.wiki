@@ -74,11 +74,11 @@ Lal Chandran - lal@igrant.io
 === Description
 We will set up a continuous environment for testing and demonstrating interoperability & security. This will contain shared infrastructure support and reusable building blocks, including open-source components. +
 This task is split into different focus areas: +
-Connectivity / Interop Testing  +
-Piloting + 
-Shared DLT Infrastructure +  
-Tools and building blocks +
-Trust lists +
+Connectivity / Interop Testing +
+Piloting +
+Shared DLT Infrastructure +
+Tools and building blocks +
+Trust lists +
 Reference Wallet 
 
 === Deliverables and Milestones
