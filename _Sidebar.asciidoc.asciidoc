@@ -25,7 +25,7 @@
 .WP4 (Interop and Infrastructure)
 [%collapsible]
 ====
-. link:./Introduction[Introduction to WP4]
+. link:./Introduction to WP4[Introduction to WP4]
 . link:./subitem10[Subitem 10]
 ====
 .WP5 (Dissemination)
