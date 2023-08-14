@@ -21,7 +21,8 @@ Month 23: D4.3 Interoperability report on wallet implementation - Report on inte
 Month 23: MS13 Interoperability descriptions finalised - D4.1, D4.2 and D4.3 submitted, providing a full overview of interoperability specifications and applicability. +
 
 == Task 4.2 Ecosystem Operation, Governance, Trust and Economics
-=== Lead Stef Haartman Stephen.Haartman@gendigital.com +
+=== Lead 
+Stef Haartman Stephen.Haartman@gendigital.com +
 
 === Description
 This task will make recommendations for the governance models for the digital travel credentials use case applications and all the scenarios involved.
