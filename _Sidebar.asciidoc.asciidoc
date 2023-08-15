@@ -26,7 +26,7 @@
 [%collapsible]
 ====
 . link:./Introduction-to-WP4[Introduction to WP4]
-. link:./Information on testing[Testing]
+. link:./Testing[Information on testing]
 ====
 .WP5 (Dissemination)
 [%collapsible]
