@@ -2,7 +2,7 @@
 [%collapsible]
 ====
 . link:./.[EWC homepage]
-. link:./subitem2[Subitem 2]
+. link:./friday-sessions[Information on Friday sessions]
 ====
 .WP1 (Project Management)
 [%collapsible]
