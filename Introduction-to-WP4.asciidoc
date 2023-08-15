@@ -1,15 +1,15 @@
 This is the introduction to WP4. It contains a short description of the various tasks, their leads and the GA deliverables.
 
 === WP4 Leads 
-Esther Makaay - esther.makaay@signicat.com +
-Viky Manaila - vmanaila@intesigroup.com 
+Esther Makaay (esther.makaay'at'signicat.com) +
+Viky Manaila (vmanaila'at'intesigroup.com) 
 
 = Tasks
 
 == Task 4.1 Interoperability Across Wallets, Formats, and Protocols
 === Leads
-Leif Johansson - leifj@sunet.se +
-Marina Adomeit - marina@sunet.se
+Leif Johansson (leifj'at'sunet.se) +
+Marina Adomeit (marina'at'sunet.se)
 
 === Description
 This task will create core interoperability specifications for the EWC ecosystem and applicability statements (including extensions) for each use case. We will reference existing standards and specifications, including the ARF where this is possible. The specifications will address both internal interoperability (how the various wallet implementations, including the European Reference Wallet, and the other infrastructure components support the use cases within EWC) and external interoperability (how the EWC ecosystem can support the use cases in other LSPs and interact with wallet- and PID-issuing solutions from all Member States), including addressing relevant gaps or issues.
@@ -22,7 +22,7 @@ Month 23: MS13 Interoperability descriptions finalised - D4.1, D4.2 and D4.3 sub
 
 == Task 4.2 Ecosystem Operation, Governance, Trust and Economics
 === Lead 
-Stef Haartman Stephen.Haartman@gendigital.com +
+Stef Haartman (Stephen.Haartman'at'gendigital.com) +
 
 === Description
 This task will make recommendations for the governance models for the digital travel credentials use case applications and all the scenarios involved.
@@ -39,8 +39,8 @@ Month 22: MS14 Recommendation for ecosystem governance & trust model and economi
 
 == Task 4.3 The (Q)EAA and Credential Lifecycle
 === Leads
-Matteo Simone Mirabelli - matteosimone.mirabelli@infocert.it +
-Andreas Abraham - andreas.abraham@validatedid.com
+Matteo Simone Mirabelli (matteosimone.mirabelli'at'infocert.it) +
+Andreas Abraham (andreas.abraham'at'validatedid.com)
 
 === Description
 This task will implement the capability of (qualified) electronic attestation of attributes issuing. (Qualified) attestation issuing services will be made available through (qualified) trust service providers, based on authentic and non-authentic sources, including the needed mechanisms to support revocation, publication of EAA catalogue(s) and other required services. The standards for (Q)EAA issuing	 will be based on the reference wallet implementation and ARF and use specific extensions where needed to support the use case.
@@ -52,8 +52,8 @@ Month 18: D4.6 At least 7 operational services providing QEAA for all wallets an
 
 == Task 4.4 Trust Services - Signing and Seals
 === Leads
-Viky Manaila - vmanaila@intesigroup.com +
-Andreas Abraham - andreas.abraham@validatedid.com
+Viky Manaila (vmanaila'at'intesigroup.com) +
+Andreas Abraham (andreas.abraham'at'validatedid.com)
 
 
 === Description
@@ -67,8 +67,8 @@ Month 20 D4.7 At least 7 operational signing services providing QES (signing and
 
 == Task 4.5 Cross Domain Pilots & Reusable Building Blocks
 === Leads
-Esther Makaay - esther.makaay@signicat.com +
-Lal Chandran - lal@igrant.io
+Esther Makaay (esther.makaay'at'signicat.com) +
+Lal Chandran (lal'at'igrant.io)
 
 
 === Description
