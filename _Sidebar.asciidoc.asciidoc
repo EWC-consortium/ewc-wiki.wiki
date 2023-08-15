@@ -1,7 +1,7 @@
 .Home
 [%collapsible]
 ====
-. link:./wiki[EWC homepage]
+. link:./.[EWC homepage]
 . link:./subitem2[Subitem 2]
 ====
 .WP1 (Project Management)
