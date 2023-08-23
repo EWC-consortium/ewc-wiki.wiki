@@ -8,7 +8,7 @@ Some Fridays will be more important than others. In order of descending importan
 * Every *first Friday of the other months* we will aim to host a specific consortium-wide-relevant topic, such as a demonstration of services, updates on the roadmap, or specific issues we need to work on. 
 * All other Fridays will have “tech-talk” placeholders and can be filled with any topic you like. 
  
-# Consortium Friday Focus Session
+# Consortium Focus Session
 Starting in September. +
 Every 3-4 months the first Friday of the month session will be dedicated to EWC Consortium Focus: We will take a look at the scenarios which we will start building and testing. Peter will explain the standards we’re going to focus on (and what parts of these standards to focus on)
 We will provide an overview of the roadmap for testing/deployment for the upcoming 3 months. +
