@@ -1,4 +1,4 @@
-This page contains information on testing in EWC. 
+This page contains public information on testing in EWC. Please do not edit without consulting and informing Task 4.5.
 
 ### Contents
   * [Introduction](#introduction)
