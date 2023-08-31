@@ -4,9 +4,9 @@ Invitations to these sessions have been sent to the consortium-mailinglist. Plea
  
 Some Fridays will be more important than others. In order of descending importance: 
 
-* Every 3-4 months there will be a *“Consortium Focus Session”*, which is relevant to all participants who will be implementing services. The first one will be held in the first week of September (“back to school”). 
-* Every *first Friday of the other months* we will aim to host a specific consortium-wide-relevant topic, such as a demonstration of services, updates on the roadmap, or specific issues we need to work on. 
-* All other Fridays will have “tech-talk” placeholders and can be filled with any topic you like. 
+* Every 3-4 months there will be a **Consortium Focus Session**, which is relevant to all participants who will be implementing services. The first one will be held in the first week of September (“back to school”). 
+* Every **first Friday of the other months** we will aim to host a specific consortium-wide-relevant topic, such as a demonstration of services, updates on the roadmap, or specific issues we need to work on. 
+* All other Fridays will have **“tech-talk” placeholders** and can be filled with any topic you like. 
  
 # Consortium Focus Session 
 Every 3-4 months the first Friday of the month session will be dedicated to EWC Consortium Focus: 
