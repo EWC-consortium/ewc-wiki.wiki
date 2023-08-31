@@ -8,10 +8,11 @@ Some Fridays will be more important than others. In order of descending importan
 * Every *first Friday of the other months* we will aim to host a specific consortium-wide-relevant topic, such as a demonstration of services, updates on the roadmap, or specific issues we need to work on. 
 * All other Fridays will have “tech-talk” placeholders and can be filled with any topic you like. 
  
-# Consortium Focus Session
-Starting in September. 
-Every 3-4 months the first Friday of the month session will be dedicated to EWC Consortium Focus: We will take a look at the scenarios which we will start building and testing. Peter will explain the standards we’re going to focus on (and what parts of these standards to focus on)
-We will provide an overview of the roadmap for testing/deployment for the upcoming 3 months. 
+# Consortium Focus Session 
+Every 3-4 months the first Friday of the month session will be dedicated to EWC Consortium Focus: 
+* We will take a look at the scenarios which we will start building and testing.
+* Peter will explain the standards we’re going to focus on (and what parts of these standards to focus on).
+* We will provide an overview of the roadmap for testing/deployment for the upcoming 3 months. 
 The goal of this session is to create clarity and some stability to this ever-changing field of specifications and requirements that we have to deal with.
 
 This will be scheduled for 2023 and 2024 on the following dates:
@@ -35,11 +36,11 @@ Draft agenda:
 * Wrap-up
   * Looking a bit further down the road
   * Q&A
-
+(Link to final agenda and slides will be added after the session.)
  
 # Monthly Friday Session
 Every other first-Friday-of-the-month there’s also a consortium-wide workshop, allowing for other relevant topics (not pertaining to the central focus and roadmap). These will be put on the agenda and shared. Some examples:
-Demonstration of services, updates on the roadmap, new insights from standardisation bodies or reference wallet, specific issues we need to work on. 
+Demonstration of services, updates on the roadmap, new insights from standardisation bodies or reference wallet, specific issues we need to work on.   
 Anyone can propose a topic for this in (link to be added after NextCloud migration).
 These sessions are scheduled for the rest of this 2023 (and evaluated for prolongation at the end of the year).
  
