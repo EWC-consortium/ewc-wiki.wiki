@@ -96,6 +96,8 @@ Can we reach each other? The main goal of connectivity testing is to verify that
 
 Every service will need to respond to a simple API-call. This is the first step in “activating” a service. It will run continuously throughout the project.
 
+![image](https://github.com/EWC-consortium/ewc-wiki/assets/141429170/ae07fb98-c66b-4c5f-9960-50a5594ea832)
+
 Lots of issues arise from (changes in) network-setup. Firewalls, load-balancers and routers can cause errors in transactions. Making some service-calls simply not go through (or only half of the time, or completely skewed). This goes both for the internal (organisational) network and external networks, such as the internet.
 
 
@@ -118,3 +120,75 @@ Connectivity testing is an ongoing effort, requiring continuous testing and reso
 We ask participants to set up automated tests on connectivity: create an automated job, sending out API-calls and checking if they receive a 200/OK response. We will provide a list of endpoints for this purpose. Task 4.5 will discuss on how to handle the reports from these jobs (we might be able to facilitate an overview that shows latest status).
 
 Errors in connectivity can be [reported as an issue in GitHub](#issues) and assigned to the contact for the unreachable service. Resolving of these issues is often a joint effort, because the cause may lie in different parts of the network and it’s not always the parties experiencing the issue that are capable of resolving it.
+
+# <a id="interop"></a>Interoperability Testing
+The main goal of interoperability testing is to verify that our services work together with the wallets. Do the interfaces understand each other? Is the interpretation of the standards aligned?
+
+Interoperability testing is based on the business scenarios from WP2 and WP3 and will cover the requirements from the ARF (Type I) and the additional requirements from the EWC scenarios (Type II).
+
+
+![image](https://github.com/EWC-consortium/ewc-wiki/assets/141429170/c32c1774-b905-4175-957a-f20008658f58)
+
+
+We will start interoperability testing with basic scenarios focusing on verifying and issuing and then later on extend these to the specific scenarios (and the attributes and roles needed in there) from the use cases. The people from T1.3 (innovation management) and T4.1 (standards and specifications) will ensure that all ARF-required functionality will be part of the interoperability tests.
+
+For all interoperability tests, there will be test-scenarios provided. Each test will provide information on who is eligible for testing (which types of participants) and have separate test cases with a template per type of participant (per role).
+
+Interoperability tests are run on all services (all public interfaces) involved in the EWC scenarios. Not all participants will run all tests, because they might not (want to) support all scenarios.
+
+![image](https://github.com/EWC-consortium/ewc-wiki/assets/141429170/ac9ff0c7-7bf6-4d4d-ad38-5451a8a4b416)
+
+All business scenarios from WP2 and WP3 will be refined to a functional level, showing the detailed flow of data between the various actors. These flows then will be mapped to interface-specifications that show the involved standards and specifications. (This will be done by “Scenario Refinement” and “Technical Design”, 2 working groups that will be set up by T1.3 in Q3 2023). This scenario- and technical refinement will be used to create test scenarios. When there are multiple candidates and not enough resources to work on all of them, priorities will be set together with the domain-leads from travel, payments and organisational identity.
+
+Each test scenario will provide information on the rationale (what is being tested and why) and describe pass/fail criteria. Issues encountered while testing can be reported in GitHub.
+
+Tests will be run based on self-assessment: participants use the test scenarios and report on their results. Since all tests will include multiple participants, lying about these results will not be very fruitful.
+
+Most tests will be based on services that, once started, will run throughout the course of our project. This means that participants who start implementation a bit later on, will still be able to catch up on the earlier interoperability tests. 
+
+Almost all test scenarios will be updated and extended to incorporate new (releases of) standards and requirements. This means that participants will run the same tests more than once (e.g. to test with a different protocol or a different set of attributes).
+
+The specifications for our ecosystem are not as mature as we’d like. The standards involved are freshly released, but not yet put to the test of true large-scale deployments. The first MVP of the reference implementation wallet will be released later this year (2023). And everything is very much in flux: the ARF and the standards and specifications are being updated and extended while we work on the implementations. This will make interoperability testing a real challenge.
+
+To create some clarity within EWC, there will [be 3-monthly focus sessions](https://github.com/EWC-consortium/ewc-wiki/wiki/friday-sessions) where the scope for interoperability is being set for the next period. This includes the scenarios we will start building and testing and the standards (and the specific parts of those standards) that are involved. 
+
+This doesn’t mean that participants cannot test other scenarios or standards than provided by the consortium focus. If you started a bit later with implementation, you might need to start with test scenarios from an earlier phase. And if you’re implementing faster than most others, of course you should try and find some other front-runners to test your implementation against. T4.5 will support you as much as we can, but the consortium focus is what sets our priority to work on.
+
+# <a id="end-user-piloting"></a>End-User Piloting
+
+Do end-users understand what we built and want them to do? End-user piloting is about functionality and UX-testing. The technical part should work (ensured by interoperability testing) and raise no issues. 
+
+![image](https://github.com/EWC-consortium/ewc-wiki/assets/141429170/60cefab7-fe6e-4629-a325-82d0104671c3)
+
+
+We will pilot selected sets of scenarios and transactions in 3 planned phases:  
+* Implementation basics – 500 friends and fans
+* Implementation extended – 500+ selected participants
+* Pre-production environment - > 10.000 “random” users
+
+This will be guided by a dedicated test-portal, providing help and instructions to the test-users.
+
+Technical support will be provided from interoperability-testing. T4.5 will use the test-scenarios and test-cases to run end-to-end tests prior to the end-user piloting.
+
+Gen will lead end-user piloting from WP2.
+
+# <a id="external-testing"></a>External / Cross-Domain Testing
+Do our solutions work outside of EWC? Does our approach align with the other LSPs? Or are we working in a bubble?
+
+We need to test against other LSPs on different levels. The most important ones being the interpretation of standards and specifications. Because most standards we’re using are new-born 1.0 versions (or not even that) that will have many different ways of being interpreted and handled. Even without being aware of it, we will create our own local dialects.
+
+This is why we should open up interoperability-testing towards other LSPs early on, to test basic functionalities and align on interpretation. This is a topic of conversation between the different LSPs, managed by the coordination team and supported by WP5 (who are liaising to external stakeholders).
+
+
+#  <a id="assessments"></a>Security and Privacy Assessments
+In order to ensure quality, compliance and protection, as well as provide risk mitigation, we will set up various assessments.
+![image](https://github.com/EWC-consortium/ewc-wiki/assets/141429170/5a8e7abb-af77-42cd-a5bc-22dc77b6e0d0)
+
+
+The main areas that we will focus on are:  
+* Security: Vulnerability Scans, Security Checks
+* Privacy: Privacy Impact Assessment (PIA)
+* Legal compliance: Conformity Assessments
+Standards and frameworks for these will be provided by WP1:
+Task 1.2: risk mitigation
+Task 1.4: legal and ethics
