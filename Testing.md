@@ -20,7 +20,9 @@ In EWC there will be a lot of testing and piloting. We will be testing technolog
 We will actively test most of the roles in the ARF ecosystem.
 ![image](https://github.com/EWC-consortium/ewc-wiki/assets/141429170/7524c895-0c51-4e17-b627-6408671a9b22)
 
-In the call for the LSPs and the proposal, it is mentioned that services must eventually be deployed in pre-production. 
+In the call for the LSPs and the proposal, it is mentioned that services must eventually be deployed in pre-production. All services will start as test-services and then gradually move on to pre-production level. At this moment we only use a test/POC-setup with test-data.
+
+All operational participants will be involved in executing testing. The organisation for this is part of several different Tasks and Work Packages (see [information on this on EWC NextCloud](https://nextcloud.ewc-consortium.eu/s/Pw2RXGQeyw3Anxw)
 
 ## <a id="types-of-tests">Types of tests in EWC
 We roughly have 4 types of testing in EWC with different purposes:
