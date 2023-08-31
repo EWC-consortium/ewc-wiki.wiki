@@ -85,7 +85,7 @@ Issues in GitHub can be placed in various swim-lanes (descriptions present in Gi
 There are various labels available to label the issues. These can be changed according to our needs.
 
 The GitHub project provides a number of views that can be changed upon request:
-* [Board-view](https://github.com/orgs/EWC-consortium/projects/2/views/2 – swimlanes for status of issue
+* [Board-view](https://github.com/orgs/EWC-consortium/projects/2/views/2) – swimlanes for status of issue
 * [List-view](https://github.com/orgs/EWC-consortium/projects/2/views/1) – spreadsheet-type view of all issues
 * [Sorted by labels](https://github.com/orgs/EWC-consortium/projects/2/views/3) – showing the number of issues per label and allow filtering per label
 * [Sorted by Assignees](https://github.com/orgs/EWC-consortium/projects/2/views/4) – showing the number of issue per assignee and allow filtering per assignee
@@ -95,8 +95,6 @@ The GitHub project provides a number of views that can be changed upon request:
 Can we reach each other? The main goal of connectivity testing is to verify that every service is reachable. All operational participants will need to support and run this test.
 
 Every service will need to respond to a simple API-call. This is the first step in “activating” a service. It will run continuously throughout the project.
-
-![image](https://github.com/EWC-consortium/ewc-wiki/assets/141429170/ae07fb98-c66b-4c5f-9960-50a5594ea832)
 
 Lots of issues arise from (changes in) network-setup. Firewalls, load-balancers and routers can cause errors in transactions. Making some service-calls simply not go through (or only half of the time, or completely skewed). This goes both for the internal (organisational) network and external networks, such as the internet.
 
@@ -126,17 +124,13 @@ The main goal of interoperability testing is to verify that our services work to
 
 Interoperability testing is based on the business scenarios from WP2 and WP3 and will cover the requirements from the ARF (Type I) and the additional requirements from the EWC scenarios (Type II).
 
-
-![image](https://github.com/EWC-consortium/ewc-wiki/assets/141429170/c32c1774-b905-4175-957a-f20008658f58)
-
-
 We will start interoperability testing with basic scenarios focusing on verifying and issuing and then later on extend these to the specific scenarios (and the attributes and roles needed in there) from the use cases. The people from T1.3 (innovation management) and T4.1 (standards and specifications) will ensure that all ARF-required functionality will be part of the interoperability tests.
 
 For all interoperability tests, there will be test-scenarios provided. Each test will provide information on who is eligible for testing (which types of participants) and have separate test cases with a template per type of participant (per role).
 
 Interoperability tests are run on all services (all public interfaces) involved in the EWC scenarios. Not all participants will run all tests, because they might not (want to) support all scenarios.
 
-![image](https://github.com/EWC-consortium/ewc-wiki/assets/141429170/ac9ff0c7-7bf6-4d4d-ad38-5451a8a4b416)
+![image](https://github.com/EWC-consortium/ewc-wiki/assets/141429170/7a03d9d2-6d70-4e85-8218-152866fed06b)
 
 All business scenarios from WP2 and WP3 will be refined to a functional level, showing the detailed flow of data between the various actors. These flows then will be mapped to interface-specifications that show the involved standards and specifications. (This will be done by “Scenario Refinement” and “Technical Design”, 2 working groups that will be set up by T1.3 in Q3 2023). This scenario- and technical refinement will be used to create test scenarios. When there are multiple candidates and not enough resources to work on all of them, priorities will be set together with the domain-leads from travel, payments and organisational identity.
 
@@ -157,9 +151,6 @@ This doesn’t mean that participants cannot test other scenarios or standards t
 # <a id="end-user-piloting"></a>End-User Piloting
 
 Do end-users understand what we built and want them to do? End-user piloting is about functionality and UX-testing. The technical part should work (ensured by interoperability testing) and raise no issues. 
-
-![image](https://github.com/EWC-consortium/ewc-wiki/assets/141429170/60cefab7-fe6e-4629-a325-82d0104671c3)
-
 
 We will pilot selected sets of scenarios and transactions in 3 planned phases:  
 * Implementation basics – 500 friends and fans
@@ -182,13 +173,11 @@ This is why we should open up interoperability-testing towards other LSPs early 
 
 #  <a id="assessments"></a>Security and Privacy Assessments
 In order to ensure quality, compliance and protection, as well as provide risk mitigation, we will set up various assessments.
-![image](https://github.com/EWC-consortium/ewc-wiki/assets/141429170/5a8e7abb-af77-42cd-a5bc-22dc77b6e0d0)
-
 
 The main areas that we will focus on are:  
 * Security: Vulnerability Scans, Security Checks
 * Privacy: Privacy Impact Assessment (PIA)
 * Legal compliance: Conformity Assessments
 Standards and frameworks for these will be provided by WP1:
-Task 1.2: risk mitigation
-Task 1.4: legal and ethics
+* Task 1.2: risk mitigation
+* Task 1.4: legal and ethics
