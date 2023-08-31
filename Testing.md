@@ -1,6 +1,6 @@
 This page contains information on testing in EWC. 
 
-Contents:  
+### Contents
   * [Introduction](#introduction)
     * [Types of tests in EWC](#types-of-tests)
   * [Service Catalogue and Test Catalogue](#catalogues)
