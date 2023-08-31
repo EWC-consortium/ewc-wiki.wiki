@@ -9,9 +9,9 @@ Some Fridays will be more important than others. In order of descending importan
 * All other Fridays will have “tech-talk” placeholders and can be filled with any topic you like. 
  
 # Consortium Focus Session
-Starting in September. +
+Starting in September. 
 Every 3-4 months the first Friday of the month session will be dedicated to EWC Consortium Focus: We will take a look at the scenarios which we will start building and testing. Peter will explain the standards we’re going to focus on (and what parts of these standards to focus on)
-We will provide an overview of the roadmap for testing/deployment for the upcoming 3 months. +
+We will provide an overview of the roadmap for testing/deployment for the upcoming 3 months. 
 The goal of this session is to create clarity and some stability to this ever-changing field of specifications and requirements that we have to deal with.
 
 This will be scheduled for 2023 and 2024 on the following dates:
@@ -39,13 +39,13 @@ Draft agenda:
  
 # Monthly Friday Session
 Every other first-Friday-of-the-month there’s also a consortium-wide workshop, allowing for other relevant topics (not pertaining to the central focus and roadmap). These will be put on the agenda and shared. Some examples:
-Demonstration of services, updates on the roadmap, new insights from standardisation bodies or reference wallet, specific issues we need to work on. +
+Demonstration of services, updates on the roadmap, new insights from standardisation bodies or reference wallet, specific issues we need to work on. 
 Anyone can propose a topic for this in (link to be added after NextCloud migration).
 These sessions are scheduled for the rest of this 2023 (and evaluated for prolongation at the end of the year).
  
 # Friday-tech-talks
 Starting on 4 August 2023. All sessions on Fridays not being the first-of-the-month are a placeholder for an open space for anyone to discuss anything that’s currently on their mind(s) in an informal setting (preferably related to the technical elements of EWC). Peter will start this off by starting up (and filling) a list for “issues-to-work-on”, because there’s a lot to resolve that the Toolbox won’t handle for us. This meeting won’t be held to an agenda and will happen according to the people who show up. It is the responsibility of the people in the meeting to manage the results within the consortium if they need follow-up.
-hese sessions are scheduled for the rest of this 2023 (and evaluated for prolongation at the end of the year).
+These sessions are scheduled for the rest of this 2023 (and evaluated for prolongation at the end of the year).
  
 To guide the structure of these meetings, there’s a Slack-channel where you can ask questions or propose topics: [#friday-sessions](https://eudigitaliden-gax7504.slack.com/archives/C05KENUB6AZ). 
 Please use that channel only in relation to the actual Friday-sessions. Any open discussion on e.g. standards should be done in [#expert-dialogue](https://eudigitaliden-gax7504.slack.com/archives/C046Q4PJV5X)
