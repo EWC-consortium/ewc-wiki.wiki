@@ -27,14 +27,14 @@ In the call for the LSPs and the proposal, it is mentioned that services must ev
 All operational participants will be involved in executing testing. The organisation for this is part of several different Tasks and Work Packages (see [information on this on EWC NextCloud](https://nextcloud.ewc-consortium.eu/s/Pw2RXGQeyw3Anxw)).
 
 ## <a id="types-of-tests">Types of tests in EWC
-We roughly have 4 types of testing in EWC with different purposes:
-1. **Connectivity-testing** 
+We have several types of testing in EWC with different purposes:
+1. [Connectivity Testing](#connectivity)
    Can we reach each other? This test verifies that every service is reachable and is the first step in “activating” a service. It will run continuously throughout the project and involve all operational participants.
-2. **Interoperability-testing**  
+2. [Interoperability Testing](#interop) 
    Verify that our services work together with the wallet. This will test the implementation of the protocols and standards in the various services when executing the scenarios. Next to basic functionalities, testing will be based on the business scenarios from WP2 and WP3 and cover all requirements from the ARF (Type I) and additional requirements from the EWC scenarios (Type II).
-3. **End-user piloting**  
+3. [End-User Piloting](#end-user-piloting) 
    Do end-users understand what we built and how to handle our services? We will test various scenarios and transactions in 3 planned phases, based on maturity.
-4. **Security and privacy assessments** 
+4. [Security and Privacy Assesments](#assessments)
    We need to ensure quality, compliance and protection on our services. 
 
 # <a id="catalogues">Service Catalogue and Test Catalogue
