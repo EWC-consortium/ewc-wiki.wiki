@@ -39,7 +39,7 @@ Draft agenda:
 (Link to final agenda and slides will be added after the session.)
  
 # Monthly Friday Session
-Every other first-Friday-of-the-month there’s also a consortium-wide workshop, allowing for other relevant topics (not pertaining to the central focus and roadmap). These will be put on the agenda and shared. Some examples:
+Every first-Friday-of-the-month when there's no Focus session, there’s a consortium-wide workshop, allowing for other relevant topics (not pertaining to the central focus and roadmap). These will be put on the agenda and shared. Some examples:
 Demonstration of services, updates on the roadmap, new insights from standardisation bodies or reference wallet, specific issues we need to work on.   
 Anyone can propose a topic for this in (link to be added after NextCloud migration).
 These sessions are scheduled for the rest of this 2023 (and evaluated for prolongation at the end of the year).
