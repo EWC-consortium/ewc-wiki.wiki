@@ -39,13 +39,14 @@ Draft agenda:
 (Link to final agenda and slides will be added after the session.)
  
 # Monthly Friday Session
-Every first-Friday-of-the-month when there's no Focus session, there’s a consortium-wide workshop, allowing for other relevant topics (not pertaining to the central focus and roadmap). These will be put on the agenda and shared. Some examples:
+Every first-Friday-of-the-month when there's no Focus session, there’s a consortium-wide workshop, allowing for other relevant topics (not necessarily pertaining to the central focus and roadmap). These will be put on the agenda and shared. Some examples:
 Demonstration of services, updates on the roadmap, new insights from standardisation bodies or reference wallet, specific issues we need to work on.   
-Anyone can propose a topic for this in (link to be added after NextCloud migration).
+
+Anyone can propose a topic for this in [this document on NextCloud](https://nextcloud.ewc-consortium.eu/s/DzMNaRL9c7BqBAp).
 These sessions are scheduled for the rest of this 2023 (and evaluated for prolongation at the end of the year).
  
 # Friday-tech-talks
-Starting on 4 August 2023. All sessions on Fridays not being the first-of-the-month are a placeholder for an open space for anyone to discuss anything that’s currently on their mind(s) in an informal setting (preferably related to the technical elements of EWC). Peter will start this off by starting up (and filling) a list for “issues-to-work-on”, because there’s a lot to resolve that the Toolbox won’t handle for us. This meeting won’t be held to an agenda and will happen according to the people who show up. It is the responsibility of the people in the meeting to manage the results within the consortium if they need follow-up.
+Starting on 4 August 2023. All sessions on Fridays not being the first-of-the-month are a placeholder for an open space for anyone to discuss anything that’s currently on their mind(s) in an informal setting (preferably related to the technical elements of EWC). Peter will start this off by starting up (and filling) [a list for “issues-to-work-on”](https://nextcloud.ewc-consortium.eu/s/zignSi5mG7EqZQ9), because there’s a lot to resolve that the Toolbox won’t handle for us. This meeting won’t be held to an agenda and will happen according to the people who show up. It is the responsibility of the people in the meeting to manage the results within the consortium if they need follow-up.
 These sessions are scheduled for the rest of this 2023 (and evaluated for prolongation at the end of the year).
  
 To guide the structure of these meetings, there’s a Slack-channel where you can ask questions or propose topics: [#friday-sessions](https://eudigitaliden-gax7504.slack.com/archives/C05KENUB6AZ). 
