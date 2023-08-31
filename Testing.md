@@ -180,6 +180,7 @@ The main areas that we will focus on are:
 * Security: Vulnerability Scans, Security Checks
 * Privacy: Privacy Impact Assessment (PIA)
 * Legal compliance: Conformity Assessments
+
 Standards and frameworks for these will be provided by WP1:
 * Task 1.2: risk mitigation
 * Task 1.4: legal and ethics
