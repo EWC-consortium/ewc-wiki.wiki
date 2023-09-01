@@ -23,7 +23,10 @@ This will be scheduled for 2023 and 2024 on the following dates:
 * 7 June 2024
 
 ## Focus Session 1 September 2023
-Agenda:
+
+[Slides and recording are on NextCloud.](https://nextcloud.ewc-consortium.eu/s/MBTse5peY8SaJ7o)
+
+Agenda:  
 * Introduction
 * Starting with testing
    * Practical guidelines (Esther)
@@ -34,8 +37,7 @@ Agenda:
 * Wrap-up
    * And Q&A
 
-
-Relevant links from the slides:
+Relevant links from the slides:  
 * [Information on testing on EWC Wiki (public document)](https://github.com/EWC-consortium/ewc-wiki/wiki/Testing)
 * [Folder /EWC/Testing on NextCloud (shared with consortium)](https://nextcloud.ewc-consortium.eu/s/LyzSfNDpX3p5ZeW) Contains (a.o.):
    * Service Catalogue
@@ -49,9 +51,6 @@ Relevant links from the slides:
 * Standards in need of review/commenting:
    * [ETSI TR 119 476 on ZKP and SD](https://www.etsi.org/deliver/etsi_tr/119400_119499/119476/01.01.01_60/tr_119476v010101p.pdf)
    * [Proposal for revision on PID rulebook 1.0.0 (commentable and public)](https://tinyurl.com/SDJWTPID)
-
-
-[Slides and recording are on NextCloud.](https://nextcloud.ewc-consortium.eu/s/MBTse5peY8SaJ7o)
 
  
 # Monthly Friday Session
