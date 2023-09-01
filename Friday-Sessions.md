@@ -23,20 +23,36 @@ This will be scheduled for 2023 and 2024 on the following dates:
 * 7 June 2024
 
 ## Focus Session 1 September 2023
-Draft agenda:
-
-* General introduction
-  * Starting implementation and deployment of services
-* Starting with testing - practical guidelines
-  * Connectivity testing
-  * Interop testing
+Agenda:
+* Introduction
+* Starting with testing
+   * Practical guidelines (Esther)
 * Technical scope for the next 3 months
-  * Explanation of the relevant (parts of) standards
-  * MVP interface design / basic architecture
+   * MVP interface design / basic architecture (Leif)
+   * Explanation of the relevant (parts of) standards (Peter)
+   * Mapping the specs to the functional flows (Marina)
 * Wrap-up
-  * Looking a bit further down the road
-  * Q&A
-(Link to final agenda and slides will be added after the session.)
+   * And Q&A
+
+
+Relevant links from the slides:
+* [Information on testing on EWC Wiki (public document)](https://github.com/EWC-consortium/ewc-wiki/wiki/Testing)
+* [Folder /EWC/Testing on NextCloud (shared with consortium)](https://nextcloud.ewc-consortium.eu/s/LyzSfNDpX3p5ZeW) Contains (a.o.):
+   * Service Catalogue
+   * Test Catalogue
+   * Test Scenarios
+   * Test Cases 
+* Our specs for the next 3 months:
+   * OIDC4VI: https://openid.net/specs/openid-4-verifiable-credential-issuance-1_0.html
+   * OIDC4VP: https://openid.net/specs/openid-connect-4-verifiable-presentations-1_0-07.html 
+   * SD-JWT: https://datatracker.ietf.org/doc/draft-ietf-oauth-selective-disclosure-jwt/  (unless you’re doing mDL)
+* Standards in need of review/commenting:
+   * [ETSI TR 119 476 on ZKP and SD](https://www.etsi.org/deliver/etsi_tr/119400_119499/119476/01.01.01_60/tr_119476v010101p.pdf)
+   * [Proposal for revision on PID rulebook 1.0.0 (commentable and public)](https://tinyurl.com/SDJWTPID)
+
+
+[Slides and recording are on NextCloud.](https://nextcloud.ewc-consortium.eu/s/MBTse5peY8SaJ7o)
+
  
 # Monthly Friday Session
 Every first-Friday-of-the-month when there's no Focus session, there’s a consortium-wide workshop, allowing for other relevant topics (not necessarily pertaining to the central focus and roadmap). These will be put on the agenda and shared. Some examples:
