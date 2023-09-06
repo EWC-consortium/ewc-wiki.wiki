@@ -1,5 +1,7 @@
 The technological focus for EWC is decided in the [Consortium Focus Sessions](https://github.com/EWC-consortium/ewc-wiki/wiki/friday-sessions) which happen every 3-4 months.
 
+Task 4.1 (Leif and Marina from SUNET) and Task 1.3 (Peter from DIGG) will monitor these specifications and inform the consortium on updates.
+
 # 1 September - 1 December 2023
 
 Our specs for the next 3 months:
@@ -15,4 +17,5 @@ HAIP includes some additional specifications:
 * SIOPv2
 * SD-JWT VC
 In turn, SD-JWT VC includes the SD- JWT specification and references the JWT CWT status list specification.
-If you want SD-JWT support for your attestations and want it to work with OpenID4VC, then HAIP is the most mature specification we have to date. There is some work that remains to be done, and the HAIP lacks some stuff (like support for OIDC federations), but these are minor things that we can add separately if we need it.
+If you want SD-JWT support for your attestations and want it to work with OpenID4VC, then HAIP is the most mature specification we have to date. There is some work that remains to be done, and the HAIP lacks some stuff (like support for OIDC federations), but these are minor things that we can add separately if we need it. This recommendation is based on the current PID Rulebook revision proposal.
+
