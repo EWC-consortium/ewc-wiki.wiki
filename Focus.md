@@ -2,7 +2,7 @@ The technological focus for EWC is decided in the [Consortium Focus Sessions](ht
 
 Task 4.1 (Leif and Marina from SUNET) and Task 1.3 (Peter from DIGG) will monitor these specifications and inform the consortium on updates.
 
-# 1 September - 1 December 2023
+# Technological focus 1 September - 1 December 2023
 
 Our specs for the next 3 months:
    * OIDC4VI: https://openid.net/specs/openid-4-verifiable-credential-issuance-1_0.html
