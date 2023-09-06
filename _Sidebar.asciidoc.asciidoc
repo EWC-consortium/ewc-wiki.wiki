@@ -29,6 +29,7 @@
 ====
 . link:./Introduction-to-WP4[Introduction to WP4]
 . link:./Testing[Information on testing]
+. link:./Focus[Information on technological focus]
 . link:./Roadmap[Deployment Roadmap]
 ====
 .WP5 (Dissemination)
