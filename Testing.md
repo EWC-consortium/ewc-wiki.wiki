@@ -24,7 +24,7 @@ We will actively test most of the roles in the ARF ecosystem.
 
 In the call for the LSPs and the proposal, it is mentioned that services must eventually be deployed in pre-production. All services will start as test-services and then gradually move on to pre-production level. At this moment we only use a test/POC-setup with test-data.
 
-All operational participants will be involved in executing testing. The organisation for this is part of several different Tasks and Work Packages (see [information on this on EWC NextCloud](https://nextcloud.ewc-consortium.eu/s/Pw2RXGQeyw3Anxw)).
+All operational participants will be involved in executing testing. The organisation for this is part of several different Tasks and Work Packages (see [information on this on EWC NextCloud](https://nextcloud.ewc-consortium.eu/f/22353)).
 
 ## <a id="types-of-tests">Types of tests in EWC
 We have several types of testing in EWC with different purposes:
@@ -41,7 +41,7 @@ We have several types of testing in EWC with different purposes:
 To facilitate the start of testing, we will begin with a few simple overviews of services involved. These will be elaborated and/or replaced by other tools later on in the pilot (e.g. trust anchors, trust lists, key management).
 
 ## <a id="service-catalogue"></a> EWC Service Catalogue
-The [EWC Service Catalogue](https://nextcloud.ewc-consortium.eu/s/fzw6rMeSqjH9Z26) (on EWC NextCloud) provides an overview of the operational services that are capable of testing in EWC and are operational on the endpoint-response (connectivity testing). There are separate sheets for the various operational roles.
+The [EWC Service Catalogue](https://nextcloud.ewc-consortium.eu/f/22422) (on EWC NextCloud) provides an overview of the operational services that are capable of testing in EWC and are operational on the endpoint-response (connectivity testing). There are separate sheets for the various operational roles.
 
 **RPs / Verifiers** – all participants in the role of Relying Party (operating a service for verifying attestations).  
 **Issuers** – all participants who have a service that issues attestations (credentials, attributes) to the wallets. Note that virtually all issuing-services will use some form of authentication and therefore should support the basic verification services.  
@@ -62,7 +62,7 @@ Additional details to be provided in the Service Catalogue for Wallets:
 * Short description: a brief description on the (test-)wallet at the given location/endpoint.
 
 ## <a id="test-catalogue"></a>EWC Test Catalogue
-The [EWC Test Catalogue ](https://nextcloud.ewc-consortium.eu/s/QwD57denHWcmqLn)(on EWC NextCloud) provides an overview of all the operational interop-test-scenarios and the services that are (or can be) involved in testing them. There are different overviews per sheet:
+The [EWC Test Catalogue ](https://nextcloud.ewc-consortium.eu/f/22421)(on EWC NextCloud) provides an overview of all the operational interop-test-scenarios and the services that are (or can be) involved in testing them. There are different overviews per sheet:
 
 **Test Scenarios** – All test scenarios with a short description, a link to the test scenario document, the status (Active, Closed, Design) and the linked test cases.  
 **Test Cases** – All test cases, their status (Active, Closed, Design), a link to the test case template and the roles involved in the test case.  
@@ -111,7 +111,7 @@ Reachability depends on location (logical and geographical). Being reachable by 
 * Trusted list providers, Authentic sources (t.b.d.), Wallet providers
 * This excludes interfaces for “outsourced” services that are used by intermediaries acting on behalf of a participant/actor
 
-Every service will need to respond to a simple API-call (HTTP-request should give a 200/OK response on a /.ping page containing basic information on the service). Specifications are provided in the [EWC ping-endpoint-response document](https://nextcloud.ewc-consortium.eu/s/FYKB6CpzzAoxkLC) document.  
+Every service will need to respond to a simple API-call (HTTP-request should give a 200/OK response on a /.ping page containing basic information on the service). Specifications are provided in the [EWC ping-endpoint-response document](https://nextcloud.ewc-consortium.eu/f/22428) document.  
 
 This is the first step in “activating” a service within EWC, whatever that service will become, together with a registration in the EWC Service Catalogue.  
 
