@@ -19,3 +19,6 @@ HAIP includes some additional specifications:
 In turn, SD-JWT VC includes the SD- JWT specification and references the JWT CWT status list specification.
 If you want SD-JWT support for your attestations and want it to work with OpenID4VC, then HAIP is the most mature specification we have to date. There is some work that remains to be done, and the HAIP lacks some stuff (like support for OIDC federations), but these are minor things that we can add separately if we need it. This recommendation is based on the current PID Rulebook revision proposal.
 
+![image](https://github.com/EWC-consortium/ewc-wiki/assets/141429170/67c72fbe-f839-4310-bb41-3b44dcc6a418)
+
+![image](https://github.com/EWC-consortium/ewc-wiki/assets/141429170/83767664-c258-400f-ad75-2b62c3661303)
