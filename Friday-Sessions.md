@@ -5,8 +5,11 @@ Invitations to these sessions have been sent to the consortium-mailinglist. Plea
 Some Fridays will be more important than others. In order of descending importance: 
 
 * Every 3-4 months there will be a [**Consortium Focus Session**](#focus), which is relevant to all participants who will be implementing services. The first one will be held in the first week of September (“back to school”). 
+  * The Focus sessions will be scheduled from 10:00-12:00 CEST
 * Every [**first Friday of the other months**](#monthly) we will aim to host a specific consortium-wide-relevant topic, such as a demonstration of services, updates on the roadmap, or specific issues we need to work on. 
+  * The first-Friday-of-the-month sessions will be scheduled from 10:00-12:00 CEST
 * All other Fridays will have [**“tech-talk” placeholders**](#techtalk) and can be filled with any topic you like. 
+  * The techtalks will be scheduled from 15:00-17:00 CEST
  
 # <a id="focus"></a>Consortium Focus Session 
 Every 3-4 months the first Friday of the month session will be dedicated to EWC Consortium Focus: 
@@ -17,12 +20,12 @@ The goal of this session is to create clarity and some stability to this ever-ch
 
 This will be scheduled for 2023 and 2024 on the following dates:
 
-* 1 September 2023
+* [1 September 2023](#sep23)
 * 1 December 2023
 * 1 March 2024
 * 7 June 2024
 
-## Focus Session 1 September 2023
+## <a id="sep23"></a>Focus Session 1 September 2023
 
 [Slides and recording are on NextCloud.](https://nextcloud.ewc-consortium.eu/s/MBTse5peY8SaJ7o)
 
