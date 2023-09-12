@@ -15,14 +15,14 @@
 .WP2 (Digital Travel Credentials Usecase)
 [%collapsible]
 ====
-. link:./subitem5[Subitem 5]
-. link:./subitem6[Subitem 6]
+. link:./Introduction-to-WP2[Introduction to WP2]
+. link:./Key-items[Key items]
 ====
 .WP3 (Wallet Applications and PDI/ODI)
 [%collapsible]
 ====
-. link:./subitem7[Subitem 7]
-. link:./subitem8[Subitem 8]
+. link:./Introduction-to-WP3[Introduction to WP3]
+. link:./Key-items[Key items]
 ====
 .WP4 (Interop and Infrastructure)
 [%collapsible]
@@ -35,6 +35,6 @@
 .WP5 (Dissemination)
 [%collapsible]
 ====
-. link:./subitem11[Subitem 11]
-. link:./subitem12[Subitem 12]
+. link:../Introduction-to-WP5[Introduction to WP5]
+. link:./Key-items[Key items]
 ====
