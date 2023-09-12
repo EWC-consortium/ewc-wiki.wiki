@@ -9,8 +9,8 @@
 .WP1 (Project Management)
 [%collapsible]
 ====
-. link:./subitem3[Subitem 3]
-. link:./subitem4[Subitem 4]
+. link:./Introduction-to-WP1[Introduction to WP1]
+. link:./Key-items[Key items]
 ====
 .WP2 (Digital Travel Credentials Usecase)
 [%collapsible]
