@@ -27,7 +27,7 @@ This will be scheduled for 2023 and 2024 on the following dates:
 
 ## <a id="sep23"></a>Focus Session 1 September 2023
 
-[Slides and recording are on NextCloud.](https://nextcloud.ewc-consortium.eu/s/MBTse5peY8SaJ7o)
+[Slides and recording are on NextCloud.](https://nextcloud.ewc-consortium.eu/f/22782)
 
 Agenda:  
 * Introduction
@@ -42,7 +42,7 @@ Agenda:
 
 Relevant links from the slides:  
 * [Information on testing on EWC Wiki (public document)](https://github.com/EWC-consortium/ewc-wiki/wiki/Testing)
-* [Folder /EWC/Testing on NextCloud (shared with consortium)](https://nextcloud.ewc-consortium.eu/s/LyzSfNDpX3p5ZeW) Contains (a.o.):
+* [Folder /EWC/Testing on NextCloud (shared with consortium)](https://nextcloud.ewc-consortium.eu/f/22352) Contains (a.o.):
    * Service Catalogue
    * Test Catalogue
    * Test Scenarios
@@ -60,7 +60,7 @@ Relevant links from the slides:
 Every first-Friday-of-the-month when there's no Focus session, there’s a consortium-wide workshop, allowing for other relevant topics (not necessarily pertaining to the central focus and roadmap). These will be put on the agenda and shared. Some examples:
 Demonstration of services, updates on the roadmap, new insights from standardisation bodies or reference wallet, specific issues we need to work on.   
 
-Anyone can propose a topic for this in [this document on NextCloud](https://nextcloud.ewc-consortium.eu/s/DzMNaRL9c7BqBAp).
+Anyone can propose a topic for this in [this document on NextCloud](https://nextcloud.ewc-consortium.eu/f/9469).
 These sessions are scheduled for the rest of this 2023 (and evaluated for prolongation at the end of the year).
 
 This will be scheduled for 2023 on the following dates:
@@ -68,7 +68,7 @@ This will be scheduled for 2023 on the following dates:
 * [6 October 2023](#oct23)
 * 3 November 2023
  
-## <a id="oct23"></a>First-Friday Session 6 October 2023
+## <a id="oct23"></a>Monthly Friday Session 6 October 2023
 
 Slides and recording will be shared through NextCloud.
 
@@ -80,7 +80,7 @@ Agenda:
 
 
 # <a id="techtalk"></a>Friday-tech-talks
-Starting on 4 August 2023. All sessions on Fridays not being the first-of-the-month are a placeholder for an open space for anyone to discuss anything that’s currently on their mind(s) in an informal setting (preferably related to the technical elements of EWC). Peter will start this off by starting up (and filling) [a list for “issues-to-work-on”](https://nextcloud.ewc-consortium.eu/s/zignSi5mG7EqZQ9), because there’s a lot to resolve that the Toolbox won’t handle for us. This meeting won’t be held to an agenda and will happen according to the people who show up. It is the responsibility of the people in the meeting to manage the results within the consortium if they need follow-up.
+Starting on 4 August 2023. All sessions on Fridays not being the first-of-the-month are a placeholder for an open space for anyone to discuss anything that’s currently on their mind(s) in an informal setting (preferably related to the technical elements of EWC). Peter will start this off by starting up (and filling) [a list for “issues-to-work-on”](https://nextcloud.ewc-consortium.eu/f/9471), because there’s a lot to resolve that the Toolbox won’t handle for us. This meeting won’t be held to an agenda and will happen according to the people who show up. It is the responsibility of the people in the meeting to manage the results within the consortium if they need follow-up.
 These sessions are scheduled for the rest of this 2023 (and evaluated for prolongation at the end of the year).
  
 To guide the structure of these meetings, there’s a Slack-channel where you can ask questions or propose topics: [#friday-sessions](https://eudigitaliden-gax7504.slack.com/archives/C05KENUB6AZ). 
