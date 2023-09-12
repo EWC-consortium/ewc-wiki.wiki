@@ -62,7 +62,23 @@ Demonstration of services, updates on the roadmap, new insights from standardisa
 
 Anyone can propose a topic for this in [this document on NextCloud](https://nextcloud.ewc-consortium.eu/s/DzMNaRL9c7BqBAp).
 These sessions are scheduled for the rest of this 2023 (and evaluated for prolongation at the end of the year).
+
+This will be scheduled for 2023 on the following dates:
+
+* [6 October 2023](#oct23)
+* 3 November 2023
  
+## <a id="oct23"></a>First-Friday Session 6 October 2023
+
+Slides and recording will be shared through NextCloud.
+
+Agenda:  
+* What is a wallet in the context of organisational wallets
+* IDunion / IDunion SCE – an introduction
+* Shared infrastructure demonstration (including integration activities with Archipels, iGrant, Findynet and/or others)
+* How can we integrate organisational wallets into EWC testing
+
+
 # <a id="techtalk"></a>Friday-tech-talks
 Starting on 4 August 2023. All sessions on Fridays not being the first-of-the-month are a placeholder for an open space for anyone to discuss anything that’s currently on their mind(s) in an informal setting (preferably related to the technical elements of EWC). Peter will start this off by starting up (and filling) [a list for “issues-to-work-on”](https://nextcloud.ewc-consortium.eu/s/zignSi5mG7EqZQ9), because there’s a lot to resolve that the Toolbox won’t handle for us. This meeting won’t be held to an agenda and will happen according to the people who show up. It is the responsibility of the people in the meeting to manage the results within the consortium if they need follow-up.
 These sessions are scheduled for the rest of this 2023 (and evaluated for prolongation at the end of the year).
