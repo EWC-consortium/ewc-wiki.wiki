@@ -4,11 +4,11 @@ Invitations to these sessions have been sent to the consortium-mailinglist. Plea
  
 Some Fridays will be more important than others. In order of descending importance: 
 
-* Every 3-4 months there will be a **Consortium Focus Session**, which is relevant to all participants who will be implementing services. The first one will be held in the first week of September (“back to school”). 
-* Every **first Friday of the other months** we will aim to host a specific consortium-wide-relevant topic, such as a demonstration of services, updates on the roadmap, or specific issues we need to work on. 
-* All other Fridays will have **“tech-talk” placeholders** and can be filled with any topic you like. 
+* Every 3-4 months there will be a [**Consortium Focus Session**](#focus), which is relevant to all participants who will be implementing services. The first one will be held in the first week of September (“back to school”). 
+* Every [**first Friday of the other months**](#monthly) we will aim to host a specific consortium-wide-relevant topic, such as a demonstration of services, updates on the roadmap, or specific issues we need to work on. 
+* All other Fridays will have [**“tech-talk” placeholders**](#techtalk) and can be filled with any topic you like. 
  
-# Consortium Focus Session 
+# <a id="focus"></a>Consortium Focus Session 
 Every 3-4 months the first Friday of the month session will be dedicated to EWC Consortium Focus: 
 * We will take a look at the scenarios which we will start building and testing.
 * Peter will explain the standards we’re going to focus on (and what parts of these standards to focus on).
@@ -53,14 +53,14 @@ Relevant links from the slides:
    * [Proposal for revision on PID rulebook 1.0.0 (commentable and public)](https://tinyurl.com/SDJWTPID)
 
  
-# Monthly Friday Session
+# <a id="monthly"></a>Monthly Friday Session
 Every first-Friday-of-the-month when there's no Focus session, there’s a consortium-wide workshop, allowing for other relevant topics (not necessarily pertaining to the central focus and roadmap). These will be put on the agenda and shared. Some examples:
 Demonstration of services, updates on the roadmap, new insights from standardisation bodies or reference wallet, specific issues we need to work on.   
 
 Anyone can propose a topic for this in [this document on NextCloud](https://nextcloud.ewc-consortium.eu/s/DzMNaRL9c7BqBAp).
 These sessions are scheduled for the rest of this 2023 (and evaluated for prolongation at the end of the year).
  
-# Friday-tech-talks
+# <a id="techtalk"></a>Friday-tech-talks
 Starting on 4 August 2023. All sessions on Fridays not being the first-of-the-month are a placeholder for an open space for anyone to discuss anything that’s currently on their mind(s) in an informal setting (preferably related to the technical elements of EWC). Peter will start this off by starting up (and filling) [a list for “issues-to-work-on”](https://nextcloud.ewc-consortium.eu/s/zignSi5mG7EqZQ9), because there’s a lot to resolve that the Toolbox won’t handle for us. This meeting won’t be held to an agenda and will happen according to the people who show up. It is the responsibility of the people in the meeting to manage the results within the consortium if they need follow-up.
 These sessions are scheduled for the rest of this 2023 (and evaluated for prolongation at the end of the year).
  
