@@ -74,7 +74,7 @@ Slides and recording will be shared through NextCloud.
 
 Agenda:  
 * What is a wallet in the context of organisational wallets
-* IDunion / IDunion SCE – an introduction
+* IDunion SCE – an introduction
 * Shared infrastructure demonstration (including integration activities with Archipels, iGrant, Findynet and/or others)
 * How can we integrate organisational wallets into EWC testing
 
