@@ -5,12 +5,14 @@ Esther Makaay (esther.makaay'at'signicat.com)
 Viky Manaila (vmanaila'at'intesigroup.com) 
 
 # Tasks
-
   * [Task 4.1 Interoperability Across Wallets, Formats, and Protocols](#4.1)
   * [Task 4.2 Ecosystem Operation, Governance, Trust and Economics](#4.2)
   * [Task 4.3 The (Q)EAA and Credential Lifecycle](#4.3)
   * [Task 4.4 Trust Services - Signing and Seals](#4.4)
   * [Task 4.5 Cross Domain Pilots & Reusable Building Blocks](#4.5)
+
+
+
 
 ## <a id="4.1"></a>Task 4.1 Interoperability Across Wallets, Formats, and Protocols
 ### Leads
