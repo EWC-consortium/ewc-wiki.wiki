@@ -1,5 +1,7 @@
 This is the introduction to WP4. It contains a short description of the various tasks, their leads and the GA deliverables.
 
+All deliverables for WP4 can be found on NextCloud - [/EWC/WP4 Interoperability and infrastructure/Deliverables WP4/](https://nextcloud.ewc-consortium.eu/f/9247)
+
 **WP4 Leads**   
 Esther Makaay (esther.makaay'at'signicat.com)  
 Viky Manaila (vmanaila'at'intesigroup.com) 
