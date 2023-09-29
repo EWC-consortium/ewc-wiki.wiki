@@ -45,13 +45,10 @@ These sessions will be recorded. Recordings and slides will be [provided through
 * Wrap-up
    * And Q&A
 
-**Relevant links from the slides**
+**Relevant information and links from this session**
 * [Information on testing on EWC Wiki (public document)](https://github.com/EWC-consortium/ewc-wiki/wiki/Testing)
-* [Folder /EWC/Testing on NextCloud (shared with consortium)](https://nextcloud.ewc-consortium.eu/f/22352) Contains (a.o.):
-   * Service Catalogue
-   * Test Catalogue
-   * Test Scenarios
-   * Test Cases 
+* [Folder /EWC/Testing on NextCloud (shared with consortium)](https://nextcloud.ewc-consortium.eu/f/22352) 
+* Technological focus: https://github.com/EWC-consortium/ewc-wiki/wiki/Focus
 * Our specs for the next 3 months:
    * OIDC4VI: https://openid.net/specs/openid-4-verifiable-credential-issuance-1_0.html
    * OIDC4VP: https://openid.net/specs/openid-connect-4-verifiable-presentations-1_0-07.html 
