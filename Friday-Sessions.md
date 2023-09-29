@@ -1,35 +1,38 @@
-EWC has "Friday Sessions": every Friday afternoon there will be a timeslot reserved for tech-talks. These will be open to all participants and we will invite relations from the EC and NiScy as well.
+EWC has "Friday Sessions": every Friday there will be a timeslot reserved for tech-talks. These will be open to all participants and we will invite relations from the EC and NiScy as well.
 
 Invitations to these sessions have been sent to the consortium-mailinglist. Contact Daria Albrecht if you want to be added to that mailinglist. Please contact Esther Makaay if you haven't received an invitation.
  
 Some Fridays will be more important than others. In order of descending importance: 
 
-* Every 3-4 months there will be a [**Consortium Focus Session**](#focus), which is relevant to all participants who will be implementing services. The first one will be held in the first week of September (“back to school”). 
+* Every 3 months there will be a [**Consortium Focus Session**](#focus), which is relevant to all participants who will be implementing services. In the Focus Session we set the scope for specifications and testing for the next period. 
   * The Focus sessions will be scheduled from 10:00-12:00 CEST
 * Every [**first Friday of the other months**](#monthly) we will aim to host a specific consortium-wide-relevant topic, such as a demonstration of services, updates on the roadmap, or specific issues we need to work on. 
   * The first-Friday-of-the-month sessions will be scheduled from 10:00-12:00 CEST
 * All other Fridays will have [**“tech-talk” placeholders**](#techtalk) and can be filled with any topic you like. 
   * The techtalks will be scheduled from 15:00-17:00 CEST
 
-Information from the Friday- and Focus-Sessions [can be found on Nextcloud](https://nextcloud.ewc-consortium.eu/f/22782). The tech-talks are informal and will not have any reports or recordings.
+Information from the Friday- and Focus-Sessions [can be found on NextCloud](https://nextcloud.ewc-consortium.eu/f/22782). The tech-talks are informal and will not have any reports or recordings.
  
 # <a id="focus"></a>Consortium Focus Session 
-Every 3-4 months the first Friday of the month session will be dedicated to EWC Consortium Focus: 
+Every 3 months on the first Friday of that month a session will be dedicated to EWC Consortium Focus: 
 * We will take a look at the scenarios which we will start building and testing.
-* Peter will explain the standards we’re going to focus on (and what parts of these standards to focus on).
+* We will explain the standards we’re going to focus on (and what parts of these standards to focus on).
 * We will provide an overview of the roadmap for testing/deployment for the upcoming 3 months. 
-The goal of this session is to create clarity and some stability to this ever-changing field of specifications and requirements that we have to deal with.
+The goal of this session is to create clarity and some stability to the ever-changing field of specifications and requirements that we have to deal with.
 
-This will be scheduled for 2023 and 2024 on the following dates from 10:00 to 12:00 CEST:
-
+The Consortium Focus Sessions will be scheduled for 2023 and 2024 on the following dates from 10:00 to 12:00 CEST:
 * [1 September 2023](#sep23)
-* 1 December 2023
+* [1 December 2023](#dec23)
 * 1 March 2024
 * 7 June 2024
+* t.b.d.
+
+These sessions will be recorded. Recordings and slides will be [provided through NextCloud](https://nextcloud.ewc-consortium.eu/f/22782).
+
 
 ## <a id="sep23"></a>Focus Session 1 September 2023
 
-[Slides and recording are on NextCloud.](https://nextcloud.ewc-consortium.eu/f/22782)
+[Slides](https://nextcloud.ewc-consortium.eu/f/22852) and [recording](https://nextcloud.ewc-consortium.eu/f/22850) are on NextCloud.
 
 **Agenda**
 * Introduction
@@ -57,7 +60,11 @@ This will be scheduled for 2023 and 2024 on the following dates from 10:00 to 12
    * [ETSI TR 119 476 on ZKP and SD](https://www.etsi.org/deliver/etsi_tr/119400_119499/119476/01.01.01_60/tr_119476v010101p.pdf)
    * [Proposal for revision on PID rulebook 1.0.0 (commentable and public)](https://tinyurl.com/SDJWTPID)
 
- 
+## <a id="dec23"></a>Focus Session 1 December 2023
+To be determined.  
+Slides and recording will be shared through [NextCloud](https://nextcloud.ewc-consortium.eu/f/22782).
+
+
 # <a id="monthly"></a>Monthly Friday Session
 Every first-Friday-of-the-month when there's no Focus session, there’s a consortium-wide workshop, allowing for other relevant topics (not necessarily pertaining to the central focus and roadmap). These will be put on the agenda and shared. Some examples:
 Demonstration of services, updates on the roadmap, new insights from standardisation bodies or reference wallet, specific issues we need to work on.   
