@@ -23,8 +23,8 @@ The goal of this session is to create clarity and some stability to the ever-cha
 The Consortium Focus Sessions will be scheduled for 2023 and 2024 on the following dates from 10:00 to 12:00 CEST:
 * [1 September 2023](#sep23)
 * [1 December 2023](#dec23)
-* 1 March 2024
-* 7 June 2024
+* [1 March 2024](#mar24)
+* [7 June 2024](#jun24)
 * t.b.d.
 
 These sessions will be recorded. Recordings and slides will be [provided through NextCloud](https://nextcloud.ewc-consortium.eu/f/22782).
@@ -61,6 +61,14 @@ These sessions will be recorded. Recordings and slides will be [provided through
 To be determined.  
 Slides and recording will be shared through [NextCloud](https://nextcloud.ewc-consortium.eu/f/22782).
 
+## <a id="mar24"></a>Focus Session 1 March 2024
+To be determined.  
+Slides and recording will be shared through [NextCloud](https://nextcloud.ewc-consortium.eu/f/22782).
+
+## <a id="jun24"></a>Focus Session 7 June 2024
+To be determined.  
+Slides and recording will be shared through [NextCloud](https://nextcloud.ewc-consortium.eu/f/22782).
+
 
 # <a id="monthly"></a>Monthly Friday Session
 Every first-Friday-of-the-month when there's no Focus session, there’s a consortium-wide workshop, allowing for other relevant topics (not necessarily pertaining to the central focus and roadmap). These will be put on the agenda and shared. Some examples:
@@ -72,11 +80,11 @@ These sessions are scheduled for the rest of this 2023 (and evaluated for prolon
 This will be scheduled for 2023 on the following dates from 10:00 to 12:00 CEST:
 
 * [6 October 2023](#oct23)
-* 3 November 2023
+* [3 November 2023](#nov23)
  
 ## <a id="oct23"></a>Monthly Friday Session 6 October 2023
 
-Slides and recording will be shared through NextCloud.
+Slides and recording will be shared through [NextCloud](https://nextcloud.ewc-consortium.eu/f/22782).
 
 Agenda:  
 * What is a wallet in the context of organisational wallets
@@ -84,6 +92,10 @@ Agenda:
 * Shared infrastructure demonstration (including integration activities with Archipels, iGrant, Findynet and/or others)
 * How can we integrate organisational wallets into EWC testing
 
+
+## <a id="nov23"></a>Monthly Friday Session 3 November 2023
+To be determined.  
+Slides and recording will be shared through [NextCloud](https://nextcloud.ewc-consortium.eu/f/22782).
 
 # <a id="techtalk"></a>Friday-tech-talks
 Starting on 4 August 2023. All sessions on Fridays not being the first-of-the-month are a placeholder for an open space for anyone to discuss anything that’s currently on their mind(s) in an informal setting (preferably related to the technical elements of EWC). Peter will start this off by starting up (and filling) [a list for “issues-to-work-on”](https://nextcloud.ewc-consortium.eu/f/9471), because there’s a lot to resolve that the Toolbox won’t handle for us. This meeting won’t be held to an agenda and will happen according to the people who show up. It is the responsibility of the people in the meeting to manage the results within the consortium if they need follow-up.
