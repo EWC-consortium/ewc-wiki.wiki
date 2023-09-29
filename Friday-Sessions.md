@@ -31,7 +31,7 @@ This will be scheduled for 2023 and 2024 on the following dates from 10:00 to 12
 
 [Slides and recording are on NextCloud.](https://nextcloud.ewc-consortium.eu/f/22782)
 
-Agenda:  
+**Agenda**
 * Introduction
 * Starting with testing
    * Practical guidelines (Esther)
@@ -42,7 +42,7 @@ Agenda:
 * Wrap-up
    * And Q&A
 
-Relevant links from the slides:  
+**Relevant links from the slides**
 * [Information on testing on EWC Wiki (public document)](https://github.com/EWC-consortium/ewc-wiki/wiki/Testing)
 * [Folder /EWC/Testing on NextCloud (shared with consortium)](https://nextcloud.ewc-consortium.eu/f/22352) Contains (a.o.):
    * Service Catalogue
