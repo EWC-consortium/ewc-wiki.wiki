@@ -20,7 +20,7 @@ Every 3-4 months the first Friday of the month session will be dedicated to EWC 
 * We will provide an overview of the roadmap for testing/deployment for the upcoming 3 months. 
 The goal of this session is to create clarity and some stability to this ever-changing field of specifications and requirements that we have to deal with.
 
-This will be scheduled for 2023 and 2024 on the following dates:
+This will be scheduled for 2023 and 2024 on the following dates from 10:00 to 12:00 CEST:
 
 * [1 September 2023](#sep23)
 * 1 December 2023
@@ -65,7 +65,7 @@ Demonstration of services, updates on the roadmap, new insights from standardisa
 Anyone can propose a topic for this in [this document on NextCloud](https://nextcloud.ewc-consortium.eu/f/9469).
 These sessions are scheduled for the rest of this 2023 (and evaluated for prolongation at the end of the year).
 
-This will be scheduled for 2023 on the following dates:
+This will be scheduled for 2023 on the following dates from 10:00 to 12:00 CEST:
 
 * [6 October 2023](#oct23)
 * 3 November 2023
@@ -83,7 +83,7 @@ Agenda:
 
 # <a id="techtalk"></a>Friday-tech-talks
 Starting on 4 August 2023. All sessions on Fridays not being the first-of-the-month are a placeholder for an open space for anyone to discuss anything that’s currently on their mind(s) in an informal setting (preferably related to the technical elements of EWC). Peter will start this off by starting up (and filling) [a list for “issues-to-work-on”](https://nextcloud.ewc-consortium.eu/f/9471), because there’s a lot to resolve that the Toolbox won’t handle for us. This meeting won’t be held to an agenda and will happen according to the people who show up. It is the responsibility of the people in the meeting to manage the results within the consortium if they need follow-up.
-These sessions are scheduled for the rest of this 2023 (and evaluated for prolongation at the end of the year).
+These sessions are scheduled for the rest of 2023 from 15:00 to 17:00 CEST (and will be evaluated for prolongation at the end of the year).
  
 To guide the structure of these meetings, there’s a Slack-channel where you can ask questions or propose topics: [#friday-sessions](https://eudigitaliden-gax7504.slack.com/archives/C05KENUB6AZ). 
 Please use that channel only in relation to the actual Friday-sessions. Any open discussion on e.g. standards should be done in [#expert-dialogue](https://eudigitaliden-gax7504.slack.com/archives/C046Q4PJV5X)
