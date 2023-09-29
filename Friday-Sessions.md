@@ -1,6 +1,6 @@
 EWC has "Friday Sessions": every Friday afternoon there will be a timeslot reserved for tech-talks. These will be open to all participants and we will invite relations from the EC and NiScy as well.
 
-Invitations to these sessions have been sent to the consortium-mailinglist. Please contact Esther Makaay if you haven't received an invitation.
+Invitations to these sessions have been sent to the consortium-mailinglist. Contact Daria Albrecht if you want to be added to that mailinglist. Please contact Esther Makaay if you haven't received an invitation.
  
 Some Fridays will be more important than others. In order of descending importance: 
 
@@ -10,6 +10,8 @@ Some Fridays will be more important than others. In order of descending importan
   * The first-Friday-of-the-month sessions will be scheduled from 10:00-12:00 CEST
 * All other Fridays will have [**“tech-talk” placeholders**](#techtalk) and can be filled with any topic you like. 
   * The techtalks will be scheduled from 15:00-17:00 CEST
+
+Information from the Friday- and Focus-Sessions [can be found on Nextcloud](https://nextcloud.ewc-consortium.eu/f/22782). The tech-talks are informal and will not have any reports or recordings.
  
 # <a id="focus"></a>Consortium Focus Session 
 Every 3-4 months the first Friday of the month session will be dedicated to EWC Consortium Focus: 
