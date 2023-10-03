@@ -73,7 +73,7 @@ A test scenario is a document that describes the interoperability test scenario 
 A test case is a template describing the test, instructions, test-steps and pass/fail criteria. It lists all the services/participants engaged in the test case. This template is also used for reporting back on executed tests.
 
 # <a id="issues"></a>Reporting And Handling Issues
-EWC uses a [GitHub Project for Testing](https://github.com/orgs/EWC-consortium/projects/2). This is a private repository. If you’re added to the EWC-consortium on GitHub, you can access it. 
+EWC uses a [GitHub Project for Testing](https://github.com/orgs/EWC-consortium/projects/2). This is a private repository. If you’re added to the EWC-consortium on GitHub, and you're logged in to GitHub, you can access it.  
 Every operational participant must have 1 or more persons to manage issues. These must be added to the [EWC-consortium on Github](https://github.com/EWC-consortium). This will be done when you onboard your service for testing and it is added to the [EWC Service Catalogue](#service-catalogue).
 * Persons from your organisation who will be handling test-issues reported by others on your services. (List 1 person per service in the EWC Service Catalogue for this. If more are involved, that person can re-assign the issues to their colleagues.)
 * Persons from your organisation who will be reporting test-issues found when testing against other services and handle any responses on these reported issues.
