@@ -84,7 +84,7 @@ This will be scheduled for 2023 on the following dates from 10:00 to 12:00 CEST:
  
 ## <a id="oct23"></a>Monthly Friday Session 6 October 2023
 
-Slides and recording will be shared through [NextCloud](https://nextcloud.ewc-consortium.eu/f/22782).
+Slides and recording are shared through [NextCloud](https://nextcloud.ewc-consortium.eu/f/35141).
 
 Agenda:  
 * What is a wallet in the context of organisational wallets
