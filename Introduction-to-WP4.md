@@ -14,8 +14,6 @@ Viky Manaila (vmanaila'at'intesigroup.com)
   * [Task 4.5 Cross Domain Pilots & Reusable Building Blocks](#4.5)
 
 
-
-
 ## <a id="4.1"></a>Task 4.1 Interoperability Across Wallets, Formats, and Protocols
 **Leads**  
 Leif Johansson (leifj'at'sunet.se)   
