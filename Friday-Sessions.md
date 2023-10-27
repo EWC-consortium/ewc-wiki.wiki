@@ -11,7 +11,7 @@ Some Fridays will be more important than others. In order of descending importan
 * All other Fridays will have [**“tech-talk” placeholders**](#techtalk) and can be filled with any topic you like. 
   * The techtalks will be scheduled from 15:00-17:00 CEST
 
-Information from the Friday- and Focus-Sessions [can be found on NextCloud](https://nextcloud.ewc-consortium.eu/f/22782). The tech-talks are informal and will not have any recordings.
+Information from the Friday- and Focus-Sessions [can be found on NextCloud](https://nextcloud.ewc-consortium.eu/f/22782). The tech-talks are informal and will not have any recordings. Any relevant topics from the tech-talks (slides, links, short description) will be on NextCloud as well. 
  
 # <a id="focus"></a>Consortium Focus Session 
 Every 3 months on the first Friday of that month a session will be dedicated to EWC Consortium Focus: 
