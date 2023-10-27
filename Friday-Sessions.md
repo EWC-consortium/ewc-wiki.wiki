@@ -100,7 +100,7 @@ Agenda:
 * End-user pilot preparation update (Stef/Gen)
 * ODI attestations - ongoing work (Michelle)
 * Working groups to facilitate technical discussions 
-* Paper on introduction to OID4VC for EUDI Wallets
+* Paper on introduction to OID4VC for EUDI Wallets (Lal)
 
 # <a id="techtalk"></a>Friday-tech-talks
 Starting on 4 August 2023. All sessions on Fridays not being the first-of-the-month are a placeholder for an open space for anyone to discuss anything that’s currently on their mind(s) in an informal setting (preferably related to the technical elements of EWC). Peter will start this off by starting up (and filling) [a list for “issues-to-work-on”](https://nextcloud.ewc-consortium.eu/f/9471), because there’s a lot to resolve that the Toolbox won’t handle for us. This meeting won’t be held to an agenda and will happen according to the people who show up. It is the responsibility of the people in the meeting to manage the results within the consortium if they need follow-up.
