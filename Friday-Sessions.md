@@ -29,10 +29,18 @@ The Consortium Focus Sessions will be scheduled for 2023 and 2024 on the followi
 
 These sessions will be recorded. Recordings and slides will be [provided through NextCloud](https://nextcloud.ewc-consortium.eu/f/22782).
 
+## <a id="dec23"></a>Focus Session 1 December 2023
+[Slides and recording](https://nextcloud.ewc-consortium.eu/f/43877) will be on NextCloud.
+
+**Agenda**
+* Current status of deployment and testing
+* Technical scope for the next 3 months
+* Roadmap and expectations
+
 
 ## <a id="sep23"></a>Focus Session 1 September 2023
 
-[Slides](https://nextcloud.ewc-consortium.eu/f/22852) and [recording](https://nextcloud.ewc-consortium.eu/f/22850) are on NextCloud.
+[Slides and recording](https://nextcloud.ewc-consortium.eu/f/33470) are on NextCloud.
 
 **Agenda**
 * Introduction
