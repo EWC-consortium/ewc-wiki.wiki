@@ -1,4 +1,4 @@
-From time-to-time, EWC will establish a working group aimed at facilitating technical discussion on topics which are brought up by the EWC Technical coordinator. 
+From time-to-time, EWC will establish a working group aimed at facilitating technical discussion on topics which are brought up by the EWC Technical coordinator. (A [list of current and proposed Working Groups](#current) is further down this page.)
 
 ## The process for setting up such groups 
 * A working group will be proposed by the EWC Technical coordinator (Peter Altmann). Such a working group shall have a specific topic and specified outcome or goal.
@@ -18,7 +18,7 @@ From time-to-time, EWC will establish a working group aimed at facilitating tech
   * Send an e-mail to request a working group, specifying the topic, describing the issue(s) and the proposed outcome or goal of the work.
 * It is helpful to discuss this proposal in one of the [Friday meetings](https://github.com/EWC-consortium/ewc-wiki/wiki/friday-sessions). Contact Esther Makaay if you want to schedule this (but you are welcome to propose it at any Techtalk).
 
-## Current Working Groups
+## <a id="current"></a>Current Working Groups
 
 ## Proposed Working Groups
 1. SD-JWT/VCDM issues
