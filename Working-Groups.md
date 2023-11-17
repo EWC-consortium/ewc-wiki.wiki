@@ -22,5 +22,18 @@ From time-to-time, EWC will establish a working group aimed at facilitating tech
 
 ## Proposed Working Groups
 1. SD-JWT/VCDM issues
+  * Goals:
+  * Timeframe:
+  * Planned deliverables:
+  * Participants:
 2. ODI definition
+  * Goals:
+  * Timeframe:
+  * Planned deliverables:
+  * Participants:
 3. QR-code standardisation
+  * Goals:
+  * Timeframe:
+  * Planned deliverables:
+  * Participants:
+
