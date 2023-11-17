@@ -17,3 +17,10 @@ From time-to-time, EWC will establish a working group aimed at facilitating tech
 * A request for a working group can be proposed to the leads for T4.1 (Leif Johanson and Marina Adomeit), who will take this up with the Technical coordinator.
   * Send an e-mail to request a working group, specifying the topic, describing the issue(s) and the proposed outcome or goal of the work.
 * It is helpful to discuss this proposal in one of the [Friday meetings](https://github.com/EWC-consortium/ewc-wiki/wiki/friday-sessions). Contact Esther Makaay if you want to schedule this (but you are welcome to propose it at any Techtalk).
+
+## Current Working Groups
+
+## Proposed Working Groups
+1. SD-JWT/VCDM issues
+2. ODI definition
+3. QR-code standardisation
