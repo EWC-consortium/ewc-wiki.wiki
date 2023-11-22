@@ -1,1 +1,0 @@
-Information on scenario refinement (to be filled)
