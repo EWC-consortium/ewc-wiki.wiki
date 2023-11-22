@@ -1,0 +1,1 @@
+This page will contain information on the Working Group for QR-code standardisation
