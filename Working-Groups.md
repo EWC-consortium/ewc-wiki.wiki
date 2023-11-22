@@ -26,7 +26,7 @@ From time-to-time, EWC will establish a working group aimed at facilitating tech
 
 # <a id="propose"></a>How to propose a Working Group
 * Send a request for an new Working Group to Marina Adomeit(marina'at'sunet.se) with Esther Makaay (esther.makaay'at'signicat.com) on cc.
-* This request should contain all the information needed to evaluate your proposal. You can find the information you need to include listed in ["Proposing a Working Group"](link to document).
+  * This request should contain all the information needed to evaluate your proposal. You can find the information you need to include listed in ["Proposing a Working Group"](link to document).
   * You can copy/paste the information in the e-mail, add a filled-out document as an attachment, or put the document on NextCloud and link to it in your mail.
 * Try to design your proposal in a narrow, specific and short-lived way. 
   * We have limited resources for support (and probably also in participation). We prefer supporting several short-time Working Groups (max 2-3 months) with a tightly scoped output (even in sketch/draft) over elaborate plans that drag on for half a year.
