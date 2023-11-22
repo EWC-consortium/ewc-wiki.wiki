@@ -1,15 +1,14 @@
 From time-to-time, EWC will establish a working group aimed at facilitating technical discussion on topics which are brought up by the EWC Technical coordinator or arise from the participants in EWC. 
 
 ### Contents
-  * [The process for setting up a Working Group](#process)
+  * [The process for EWC Working Groups](#process)
   * [How to propose a Working Group](#propose)
   * [List of active Working Groups](#active)
   * [List of proposed Working Groups](#proposed)
   * [List of Working Groups that have finished](#finished)
 
-(A [list of current and proposed Working Groups](#current) is further down this page.)
 
-## <a id="process"></a>The process for setting up a Working Group
+# <a id="process"></a>The process for setting up a Working Group
 * A request for a Working Group can be proposed to the leads for T4.1 (Leif Johanson and Marina Adomeit), who will take this up with the Technical coordinator (Peter Altmann).
   * Send an e-mail to request a working group, specifying the topic, describing the issue(s) and the proposed outcome or goal of the work.
   * It is helpful to discuss this proposal in one of the [Friday meetings](https://github.com/EWC-consortium/ewc-wiki/wiki/friday-sessions). Contact Esther Makaay if you want to schedule this (but you are welcome to propose it at any Techtalk).
@@ -25,7 +24,7 @@ From time-to-time, EWC will establish a working group aimed at facilitating tech
 * Progress and intermediary results can be discussed in the EWC [Friday meetings](https://github.com/EWC-consortium/ewc-wiki/wiki/friday-sessions).
 * When the Working Group is in agreement, the chair shares the outputs with the EWC consortium.
 
-## <a id="propose"></a>How to propose a Working Group
+# <a id="propose"></a>How to propose a Working Group
 * Send a request for an new Working Group to Marina Adomeit(marina'at'sunet.se) with Esther Makaay (esther.makaay'at'signicat.com) on cc.
 * This request should contain all the information needed to evaluate your proposal. You can find the information you need to include listed in ["Proposing a Working Group"](link to document).
   * You can copy/paste the information in the e-mail, add a filled-out document as an attachment, or put the document on NextCloud and link to it in your mail.
@@ -49,9 +48,9 @@ What happens next?
 * The actual work will start, supported by T4.1.
 
 
-## <a id="active"></a>Active Working Groups
+# <a id="active"></a>Active Working Groups
 
-## <a id="proposed"></a>Proposed Working Groups
+# <a id="proposed"></a>Proposed Working Groups
 1. SD-JWT/VCDM issues
   * Goals:
   * Timeframe:
@@ -65,5 +64,5 @@ What happens next?
   * Timeframe:
   * Planned deliverables:
 
-## <a id="finished"></a>Working Groups that have finished
+# <a id="finished"></a>Working Groups that have finished
 
