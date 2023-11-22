@@ -36,7 +36,7 @@ From time-to-time, EWC will establish a working group aimed at facilitating tech
 * Ask for help in designing and setting up your proposal if you are unsure how to scope or phrase it. (Ask Marina and Esther)
 * You can always discuss any ideas on a proposal for a Working Group in the [Friday meetings](https://github.com/EWC-consortium/ewc-wiki/wiki/friday-sessions).
 
-What happens next?
+**What happens next?**
 * After sending a proposal for a new Working Group, it will be evaluated (T4.1 with Technical Coordinator).
   * If there are any further questions, the evaluation group will reach out to the requestor.
 * The outcome and status will be communicated (to the requestor and on this page).
