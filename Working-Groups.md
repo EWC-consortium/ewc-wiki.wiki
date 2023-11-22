@@ -8,7 +8,7 @@ From time-to-time, EWC will establish a working group aimed at facilitating tech
   * [List of Working Groups that have finished](#finished)
 
 
-# <a id="process"></a>The process for setting up a Working Group
+# <a id="process"></a>The process for EWC Working Groups
 * A request for a Working Group can be proposed to the leads for T4.1 (Leif Johanson and Marina Adomeit), who will take this up with the Technical coordinator (Peter Altmann).
   * Send an e-mail to request a working group, specifying the topic, describing the issue(s) and the proposed outcome or goal of the work.
   * It is helpful to discuss this proposal in one of the [Friday meetings](https://github.com/EWC-consortium/ewc-wiki/wiki/friday-sessions). Contact Esther Makaay if you want to schedule this (but you are welcome to propose it at any Techtalk).
