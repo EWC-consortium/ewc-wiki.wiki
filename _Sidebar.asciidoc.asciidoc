@@ -2,39 +2,26 @@
 [%collapsible]
 ====
 . link:./.[EWC homepage]
-. link:./friday-sessions[EWC Friday Sessions]
-. link:./scenario-refinement[Information on Scenario Refinement]
-. link:./technical-design[Information on Technical Design]
-====
-.WP1 (Project Management)
-[%collapsible]
-====
-. link:./Introduction-to-WP1[Introduction to WP1]
-. link:./Key-items[Key items]
-====
-.WP2 (Digital Travel Credentials Usecase)
-[%collapsible]
-====
-. link:./Introduction-to-WP2[Introduction to WP2]
-. link:./Key-items[Key items]
-====
-.WP3 (Wallet Applications and PDI/ODI)
-[%collapsible]
-====
-. link:./Introduction-to-WP3[Introduction to WP3]
-. link:./Key-items[Key items]
-====
-.WP4 (Interop and Infrastructure)
-[%collapsible]
-====
+. link:./Getting-started[Getting Started]
 . link:./Introduction-to-WP4[Introduction to WP4]
+====
+.Friday Sessions 
+[%collapsible]
+====
+. link:./friday-sessions[EWC Friday Sessions]
+. link:./Focus[Information on technological focus]
+====
+.Working Groups
+[%collapsible]
+====
+. link:./Working-Groups[EWC Working Groups]
+. link:./wg-QR-code-standardisation[WG QR-code Standardisation]
+. link:./wg-ODI[WG ODI]
+====
+.Testing and Deployment Roadmap
+[%collapsible]
+====
 . link:./Testing[Information on testing]
 . link:./Focus[Information on technological focus]
 . link:./Roadmap[Deployment Roadmap]
-====
-.WP5 (Dissemination)
-[%collapsible]
-====
-. link:../Introduction-to-WP5[Introduction to WP5]
-. link:./Key-items[Key items]
 ====
