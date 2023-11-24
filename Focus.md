@@ -1,4 +1,4 @@
-The technological focus for EWC is presented in the [Consortium Focus Sessions](https://github.com/EWC-consortium/ewc-wiki/wiki/friday-sessions) which happen every 3-4 months.
+The technological focus for EWC is updated presented in the [Consortium Focus Sessions](https://github.com/EWC-consortium/ewc-wiki/wiki/friday-sessions) which happen every 3-4 months.
 
 Task 4.1 (Leif and Marina from SUNET) and Task 1.3 (Peter from DIGG) will monitor these specifications and inform the consortium on updates.
 
