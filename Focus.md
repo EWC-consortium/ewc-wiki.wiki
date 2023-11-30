@@ -6,10 +6,8 @@ Task 4.1 (Leif and Marina from SUNET) and Task 1.3 (Peter from DIGG) will monito
 
 Our specs for the next 3 months:
    * OIDC4VI: https://openid.net/specs/openid-4-verifiable-credential-issuance-1_0.html
-   * OIDC4VP: https://openid.net/specs/openid-connect-4-verifiable-presentations-1_0-07.html 
-   * SD-JWT: https://datatracker.ietf.org/doc/draft-ietf-oauth-selective-disclosure-jwt/  (unless you’re doing mDL)
-
-On SD-JWT we recommend looking at HAIP:  https://vcstuff.github.io/oid4vc-haip-sd-jwt-vc/draft-oid4vc-haip-sd-jwt-vc.html 
+   * OIDC4VP: https://openid.net/specs/openid-4-verifiable-presentations-1_0.html
+   * HAIP (transitively details both SD-JWT and SD-JWT VC): https://vcstuff.github.io/oid4vc-haip-sd-jwt-vc/draft-oid4vc-haip-sd-jwt-vc.html  (unless you’re doing mDL)
 
 HAIP includes some additional specifications:
 * OpenID for Verifiable Credential Issuance
