@@ -60,9 +60,13 @@ These sessions will be recorded. Recordings and slides will be [provided through
 [Slides and recording](https://nextcloud.ewc-consortium.eu/f/43877) will be on NextCloud.
 
 **Agenda**
-* Current status of deployment and testing
-* Technical scope for the next 3 months
-* Roadmap and expectations
+* Focus session - introduction
+* Looking back: what happened since 1 September
+* Standards and specifications: what’s going on in the outside world
+* Technical scope 1 December 2023 – 1 March 2024
+* Deployment profiles
+* Going ahead: testing, piloting and roadmap
+
 
 ## <a id="mar24"></a>Focus Session 1 March 2024
 To be determined.  
@@ -80,10 +84,11 @@ Demonstration of services, updates on the roadmap, new insights from standardisa
 Anyone can propose a topic for this in [this document on NextCloud](https://nextcloud.ewc-consortium.eu/f/9469).
 These sessions are scheduled for the rest of this 2023 (and evaluated for prolongation at the end of the year).
 
-This will be scheduled for 2023 on the following dates from 10:00 to 12:00 CEST:
+This will be scheduled on the following dates from 10:00 to 12:00 CEST:
 
 * [6 October 2023](#oct23)
 * [3 November 2023](#nov23)
+* [12 January 2023](#jan24)
  
 ## <a id="oct23"></a>Monthly Friday Session 6 October 2023
 
@@ -104,6 +109,11 @@ Agenda:
 * ODI attestations - ongoing work (Michelle)
 * Working groups to facilitate technical discussions 
 * Paper on introduction to OID4VC for EUDI Wallets (Lal)
+
+## <a id="jan24"></a>Monthly Friday Session 12 January 2024
+
+Agenda:
+* The interoperability testbed (ITB) by UAegean
 
 # <a id="techtalk"></a>Friday-tech-talks
 Starting on 4 August 2023. All sessions on Fridays not being the first-of-the-month are a placeholder for an open space for anyone to discuss anything that’s currently on their mind(s) in an informal setting (preferably related to the technical elements of EWC). Peter will start this off by starting up (and filling) [a list for “issues-to-work-on”](https://nextcloud.ewc-consortium.eu/f/9471), because there’s a lot to resolve that the Toolbox won’t handle for us. This meeting won’t be held to an agenda and will happen according to the people who show up. It is the responsibility of the people in the meeting to manage the results within the consortium if they need follow-up.
