@@ -20,6 +20,10 @@ Every 3 months on the first Friday of that month a session will be dedicated to 
 * We will provide an overview of the roadmap for testing/deployment for the upcoming 3 months. 
 The goal of this session is to create clarity and some stability to the ever-changing field of specifications and requirements that we have to deal with.
 
+Current technology focus: https://github.com/EWC-consortium/ewc-wiki/wiki/Focus
+More information on the roadmap: https://github.com/EWC-consortium/ewc-wiki/wiki/Roadmap
+Information on testing: https://github.com/EWC-consortium/ewc-wiki/wiki/Testing
+
 The Consortium Focus Sessions will be scheduled for 2023 and 2024 on the following dates from 10:00 to 12:00 CEST:
 * [1 September 2023](#sep23)
 * [1 December 2023](#dec23)
@@ -43,18 +47,6 @@ These sessions will be recorded. Recordings and slides will be [provided through
    * Mapping the specs to the functional flows (Marina)
 * Wrap-up
    * And Q&A
-
-**Relevant information and links from this session**
-* [Information on testing on EWC Wiki (public document)](https://github.com/EWC-consortium/ewc-wiki/wiki/Testing)
-* [Folder /EWC/Testing on NextCloud (shared with consortium)](https://nextcloud.ewc-consortium.eu/f/22352) 
-* Technological focus: https://github.com/EWC-consortium/ewc-wiki/wiki/Focus
-* Our specs for the next 3 months:
-   * OIDC4VI: https://openid.net/specs/openid-4-verifiable-credential-issuance-1_0.html
-   * OIDC4VP: https://openid.net/specs/openid-connect-4-verifiable-presentations-1_0-07.html 
-   * SD-JWT: https://datatracker.ietf.org/doc/draft-ietf-oauth-selective-disclosure-jwt/  (unless you’re doing mDL)
-* Standards in need of review/commenting:
-   * [ETSI TR 119 476 on ZKP and SD](https://www.etsi.org/deliver/etsi_tr/119400_119499/119476/01.01.01_60/tr_119476v010101p.pdf)
-   * [Proposal for revision on PID rulebook 1.0.0 (commentable and public)](https://tinyurl.com/SDJWTPID)
 
 ## <a id="dec23"></a>Focus Session 1 December 2023
 [Slides and recording](https://nextcloud.ewc-consortium.eu/f/43877) will be on NextCloud.
