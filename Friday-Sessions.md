@@ -20,9 +20,9 @@ Every 3 months on the first Friday of that month a session will be dedicated to 
 * We will provide an overview of the roadmap for testing/deployment for the upcoming 3 months. 
 The goal of this session is to create clarity and some stability to the ever-changing field of specifications and requirements that we have to deal with.
 
-Current technology focus: https://github.com/EWC-consortium/ewc-wiki/wiki/Focus
-More information on the roadmap: https://github.com/EWC-consortium/ewc-wiki/wiki/Roadmap
-Information on testing: https://github.com/EWC-consortium/ewc-wiki/wiki/Testing
+Current technology focus: https://github.com/EWC-consortium/ewc-wiki/wiki/Focus  
+More information on the roadmap: https://github.com/EWC-consortium/ewc-wiki/wiki/Roadmap  
+Information on testing: https://github.com/EWC-consortium/ewc-wiki/wiki/Testing  
 
 The Consortium Focus Sessions will be scheduled for 2023 and 2024 on the following dates from 10:00 to 12:00 CEST:
 * [1 September 2023](#sep23)
