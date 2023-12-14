@@ -17,8 +17,8 @@ This is the schedule for the next period, where we plan to take some time in the
  | 2023 | Sessions | 
  |----|----| 
  | 15 December | 15:00 Last tech-talk of this year | 
- | 22 December | no tech-talk (Christmas holiday) | 
- | 29 December | no tech-talk (Christmas holiday) |   
+ | 22 December | no tech-talk (holiday break) | 
+ | 29 December | no tech-talk (holiday break) |   
 
  | 2024 | Sessions | 
  |----|----| 
