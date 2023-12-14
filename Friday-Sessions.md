@@ -13,10 +13,10 @@ Some Fridays will be more important than others. In order of descending importan
 
 Information from the Friday- and Focus-Sessions [can be found on NextCloud](https://nextcloud.ewc-consortium.eu/f/22782). The tech-talks are informal and will not have any recordings. Any relevant topics from the tech-talks (slides, links, short description) will be on NextCloud as well. 
 
-This is the schedule for the next period:
+This is the schedule for the next period:  
 |15 December|15:00 Last tech-talk of this year|
 |22 December|no tech-talk (Christmas holiday)|
-|29 December|no tech-talk (Christmas holiday)|
+|29 December|no tech-talk (Christmas holiday)|  
 
 5 January	15:00 Regular tech-talk
 12 January 	10:00 Monthly Friday Session (ITB and Amadeus)
