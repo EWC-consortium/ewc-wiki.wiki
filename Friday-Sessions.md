@@ -1,6 +1,6 @@
 EWC has "Friday Sessions": every Friday there will be a timeslot reserved for tech-talks. These will be open to all participants and we will invite relations from the EC and NiScy as well.
 
-Invitations to these sessions have been sent to the consortium-mailinglist. Contact Daria Albrecht if you want to be added to that mailinglist. Please contact Esther Makaay if you haven't received an invitation.
+Invitations to these sessions are being sent to the consortium-mailinglist. Contact Daria Albrecht if you want to be added to that mailinglist. Please contact Esther Makaay if you haven't received an invitation.
  
 Some Fridays will be more important than others. In order of descending importance: 
 
@@ -12,6 +12,21 @@ Some Fridays will be more important than others. In order of descending importan
   * The techtalks will be scheduled from 15:00-17:00 CEST
 
 Information from the Friday- and Focus-Sessions [can be found on NextCloud](https://nextcloud.ewc-consortium.eu/f/22782). The tech-talks are informal and will not have any recordings. Any relevant topics from the tech-talks (slides, links, short description) will be on NextCloud as well. 
+
+This is the schedule for the next period:
+|15 December|15:00 Last tech-talk of this year|
+|22 December|no tech-talk (Christmas holiday)|
+|29 December|no tech-talk (Christmas holiday)|
+
+5 January	15:00 Regular tech-talk
+12 January 	10:00 Monthly Friday Session (ITB and Amadeus)
+19 January	15:00 Reserved for workshop (SD-JWT/HAIP profiles)
+26 January	15:00 Reserved for workshop (Revocation)
+2 February 	10:00 Monthly Friday Session
+9 February	15:00 Reserved for workshop (Backup/restore/migration)
+16 February	15:00 Reserved for workshop (BBS+ capabilities)
+23 February 	15:00 Regular tech-talk
+1 March		10:00 Consortium Focus Session 
  
 # <a id="focus"></a>Consortium Focus Session 
 Every 3 months on the first Friday of that month a session will be dedicated to EWC Consortium Focus: 
