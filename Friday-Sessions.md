@@ -99,7 +99,8 @@ This will be scheduled on the following dates from 10:00 to 12:00 CEST:
 
 * [6 October 2023](#oct23)
 * [3 November 2023](#nov23)
-* [12 January 2023](#jan24)
+* [12 January 2024](#jan24)
+* [2 February 2024](#feb24)
  
 ## <a id="oct23"></a>Monthly Friday Session 6 October 2023
 
@@ -122,10 +123,17 @@ Agenda:
 * Paper on introduction to OID4VC for EUDI Wallets (Lal)
 
 ## <a id="jan24"></a>Monthly Friday Session 12 January 2024
+Slides and recording will be shared through [NextCloud](https://nextcloud.ewc-consortium.eu/f/51016)
 
 Agenda:
 * Information and demonstration of the Interoperability Testbed (ITB) by UAegean
 * Experiences and demo on integration from the team of Amadeus 
+
+## <a id="feb24"></a>Monthly Friday Session 2 February 2024
+Slides and recording will be shared through [NextCloud](https://nextcloud.ewc-consortium.eu/f/51019)
+
+Agenda t.b.d.
+
 
 # <a id="techtalk"></a>Friday-tech-talks
 All sessions on Fridays not being the first-of-the-month are a placeholder for an open space for anyone to discuss anything that’s currently on their mind(s) in an informal setting (preferably related to the technical elements of EWC). This meeting won’t be held to an agenda and will happen according to the people who show up. It is the responsibility of the people in the meeting to manage the results within the consortium if they need follow-up.
