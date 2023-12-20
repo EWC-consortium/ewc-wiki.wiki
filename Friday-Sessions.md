@@ -133,6 +133,8 @@ Agenda:
 Slides and recording will be shared through [NextCloud](https://nextcloud.ewc-consortium.eu/f/51019)
 
 Agenda t.b.d.
+Preliminary topics/agenda:
+* Workshop on EBSI
 
 
 # <a id="techtalk"></a>Friday-tech-talks
