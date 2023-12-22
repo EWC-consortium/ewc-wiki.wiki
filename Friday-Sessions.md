@@ -127,6 +127,9 @@ Slides and recording will be shared through [NextCloud](https://nextcloud.ewc-co
 
 Agenda:
 * Information and demonstration of the Interoperability Testbed (ITB) by UAegean
+  * [Information on the EC JoinUp website on this Interoperability Solution](
+https://joinup.ec.europa.eu/collection/interoperability-test-bed-repository/solution/interoperability-test-bed/news/itb-support-uaegean-and-eudi-wallet-testing)
+  * [Documentation and information for EWC](https://drive.google.com/drive/folders/1X8bz5yBWZoJYgW46W_4BLMqr2QwxIqu6)
 * Experiences and demo on integration from the team of Amadeus 
 
 ## <a id="feb24"></a>Monthly Friday Session 2 February 2024
