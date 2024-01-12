@@ -128,6 +128,9 @@ https://joinup.ec.europa.eu/collection/interoperability-test-bed-repository/solu
 * Experiences and demo on integration from the team of Amadeus 
 * Introduction to WIF (Wallet Interoperability Framework)
   * [Github repository on WIF](https://github.com/WalletInteroperabilityLab/eudi-wif)
+  * [Presentation by Giuseppe de Marco](https://docs.google.com/presentation/d/13FvGbd-pxoKw4VMCrdjOE8MlGLAs6m04eRPHc0N_kRM/edit#slide=id.g2a19745b8df_0_22)
+
+Because of unexpected illness of the presenters of UAegean, we had to skip the topic on the ITB. This will be postponed to a later date.
 
 ## <a id="feb24"></a>Monthly Friday Session 2 February 2024
 Slides and recording will be shared through [NextCloud](https://nextcloud.ewc-consortium.eu/f/51019)
