@@ -129,6 +129,9 @@ https://joinup.ec.europa.eu/collection/interoperability-test-bed-repository/solu
 * Introduction to WIF (Wallet Interoperability Framework)
   * [Github repository on WIF](https://github.com/WalletInteroperabilityLab/eudi-wif)
   * [Presentation by Giuseppe de Marco](https://docs.google.com/presentation/d/13FvGbd-pxoKw4VMCrdjOE8MlGLAs6m04eRPHc0N_kRM/edit#slide=id.g2a19745b8df_0_22)
+  * [Open Source Italian wallet implementation for App IO](https://github.com/pagopa/io-wallet)
+  * [A package for React Native to provide data structures, helpers and API to IO Wallet to obtain and manage Wallet Instance Attestations](https://github.com/pagopa/io-react-native-wallet)
+  * [The IdentityPython is a set of projects that provide implementation of key federation and identity technologies](http://idpy.org/)
 
 Because of unexpected illness of the presenters of UAegean, we had to skip the topic on the ITB. This will be postponed to a later date.
 
