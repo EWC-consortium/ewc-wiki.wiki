@@ -132,6 +132,7 @@ https://joinup.ec.europa.eu/collection/interoperability-test-bed-repository/solu
   * [Open Source Italian wallet implementation for App IO](https://github.com/pagopa/io-wallet)
   * [A package for React Native to provide data structures, helpers and API to IO Wallet to obtain and manage Wallet Instance Attestations](https://github.com/pagopa/io-react-native-wallet)
   * [The IdentityPython is a set of projects that provide implementation of key federation and identity technologies](http://idpy.org/)
+  * [The tiime unconference is an opportunity to interact with the idpy projects](https://tiime-unconference.eu/)
 
 Because of unexpected illness of the presenters of UAegean, we had to skip the topic on the ITB. This will be postponed to a later date.
 
