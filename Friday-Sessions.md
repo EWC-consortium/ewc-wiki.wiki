@@ -13,19 +13,7 @@ Some Fridays will be more important than others. In order of descending importan
 
 Information from the Friday- and Focus-Sessions [can be found on NextCloud](https://nextcloud.ewc-consortium.eu/f/22782). The tech-talks are informal and will not have any recordings. Any relevant topics from the tech-talks (slides, links, short description) will be on NextCloud as well. 
 
-This is the schedule for the next period, where we plan to take some time in the tech-talks to focus on specific topics:
 
- | 2024 | Sessions | 
- |----|----| 
- |5 January | 15:00 Regular tech-talk|
- |12 January  | 10:00 Monthly Friday Session|
- |19 January | 15:00 Reserved for workshop (SD-JWT/HAIP profiles)|
- |26 January | 15:00 Reserved for workshop (Revocation)|
- |2 February | 10:00 Monthly Friday Session|
- |9 February | 15:00 Reserved for workshop (Backup/restore/migration)|
- |16 February | 15:00 Reserved for workshop (BBS+ capabilities)|
- |23 February  | 15:00 Regular tech-talk|
- |1 March | 10:00 Consortium Focus Session |
  
 # <a id="focus"></a>Consortium Focus Session 
 Every 3 months on the first Friday of that month a session will be dedicated to EWC Consortium Focus: 
@@ -63,7 +51,7 @@ These sessions will be recorded. Recordings and slides will be [provided through
    * And Q&A
 
 ## <a id="dec23"></a>Focus Session 1 December 2023
-[Slides and recording](https://nextcloud.ewc-consortium.eu/f/43877) will be on NextCloud.
+[Slides and recording](https://nextcloud.ewc-consortium.eu/f/43877) are on NextCloud.
 
 **Agenda**
 * Focus session - introduction
@@ -88,7 +76,6 @@ Every first-Friday-of-the-month when there's no Focus session, there’s a conso
 Demonstration of services, updates on the roadmap, new insights from standardisation bodies or reference wallet, specific issues we need to work on.   
 
 Anyone can propose a topic for this in [this document on NextCloud](https://nextcloud.ewc-consortium.eu/f/9469).
-These sessions are scheduled for the rest of this 2023 (and evaluated for prolongation at the end of the year).
 
 This will be scheduled on the following dates from 10:00 to 12:00 CEST:
 
@@ -109,7 +96,7 @@ Agenda:
 
 
 ## <a id="nov23"></a>Monthly Friday Session 3 November 2023
-Slides and recording will be shared through [NextCloud](https://nextcloud.ewc-consortium.eu/f/41594).
+Slides and recording are shared through [NextCloud](https://nextcloud.ewc-consortium.eu/f/41594).
 
 Agenda:
 * End-user pilot preparation update (Stef/Gen)
@@ -118,7 +105,7 @@ Agenda:
 * Paper on introduction to OID4VC for EUDI Wallets (Lal)
 
 ## <a id="jan24"></a>Monthly Friday Session 12 January 2024
-Slides and recording will be shared through [NextCloud](https://nextcloud.ewc-consortium.eu/f/51016)
+Slides and recording are shared through [NextCloud](https://nextcloud.ewc-consortium.eu/f/51016)
 
 Agenda:
 * Information and demonstration of the Interoperability Testbed (ITB) by UAegean
@@ -142,6 +129,7 @@ Slides and recording will be shared through [NextCloud](https://nextcloud.ewc-co
 Agenda t.b.d.
 Preliminary topics/agenda:
 * Workshop on EBSI
+* Revisiting WIF (Wallet Interoperability Framework)
 
 
 # <a id="techtalk"></a>Friday-tech-talks
