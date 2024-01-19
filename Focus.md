@@ -7,7 +7,7 @@ Task 4.1 (Leif and Marina from SUNET) and Task 1.3 (Peter from DIGG) will monito
 Our specs for the next 3 months:
    * https://openid.net/specs/openid-4-verifiable-credential-issuance-1_0-12.html
    * https://openid.net/specs/openid-4-verifiable-presentations-1_0-18.html
-   * HAIP (transitively details both SD-JWT and SD-JWT VC): https://openid.github.io/oid4vc-haip-sd-jwt-vc/draft-oid4vc-haip-sd-jwt-vc.html (unless you’re doing mDL)
+   * HAIP (transitively details both SD-JWT and SD-JWT VC): https://github.com/openid/oid4vc-haip-sd-jwt-vc (unless you’re doing mDL)
 
 HAIP includes some additional specifications:
 * OpenID for Verifiable Credential Issuance
