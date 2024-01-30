@@ -128,7 +128,11 @@ Slides and recording will be shared through [NextCloud](https://nextcloud.ewc-co
 
 Agenda t.b.d.
 Preliminary topics/agenda:
-* Workshop on EBSI
+* Information and demonstration of the Interoperability Testbed (ITB) by UAegean
+  * [Information on the EC JoinUp website on this Interoperability Solution](
+https://joinup.ec.europa.eu/collection/interoperability-test-bed-repository/solution/interoperability-test-bed/news/itb-support-uaegean-and-eudi-wallet-testing)
+  * [Documentation and information for EWC](https://drive.google.com/drive/folders/1X8bz5yBWZoJYgW46W_4BLMqr2QwxIqu6)
+* EWC Wallet interoperability specifications (refinement of interfaces for alignment within EWC) by Lal/iGrant
 * Revisiting WIF (Wallet Interoperability Framework)
 
 
