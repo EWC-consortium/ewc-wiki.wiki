@@ -126,8 +126,7 @@ Because of unexpected illness of the presenters of UAegean, we had to skip the t
 ## <a id="feb24"></a>Monthly Friday Session 2 February 2024
 Slides and recording will be shared through [NextCloud](https://nextcloud.ewc-consortium.eu/f/51019)
 
-Agenda t.b.d.
-Preliminary topics/agenda:
+Agenda:
 * Information and demonstration of the Interoperability Testbed (ITB) by UAegean
   * [Information on the EC JoinUp website on this Interoperability Solution](
 https://joinup.ec.europa.eu/collection/interoperability-test-bed-repository/solution/interoperability-test-bed/news/itb-support-uaegean-and-eudi-wallet-testing)
