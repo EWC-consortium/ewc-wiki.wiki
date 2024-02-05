@@ -13,6 +13,8 @@ Some Fridays will be more important than others. In order of descending importan
 
 Information from the Friday- and Focus-Sessions [can be found on NextCloud](https://nextcloud.ewc-consortium.eu/f/22782). The tech-talks are informal and will not have any recordings. Any relevant topics from the tech-talks (slides, links, short description) will be on NextCloud as well. 
 
+Invitations have been sent out for meetings until 26 April.
+Because of holidays and the General Assembly, NO Friday meetings are planned on: 29 March, 5 April and 12 April.
 
  
 # <a id="focus"></a>Consortium Focus Session 
@@ -64,8 +66,7 @@ These sessions will be recorded. Recordings and slides will be [provided through
 
 ## <a id="mar24"></a>Focus Session 1 March 2024
 To be determined.  
-Slides and recording will be shared through [NextCloud](https://nextcloud.ewc-consortium.eu/f/22782).
-
+Slides and recording will be shared through [NextCloud](https://nextcloud.ewc-consortium.eu/f/57927).
 ## <a id="jun24"></a>Focus Session 7 June 2024
 To be determined.  
 Slides and recording will be shared through [NextCloud](https://nextcloud.ewc-consortium.eu/f/22782).
@@ -83,6 +84,7 @@ This will be scheduled on the following dates from 10:00 to 12:00 CEST:
 * [3 November 2023](#nov23)
 * [12 January 2024](#jan24)
 * [2 February 2024](#feb24)
+* [26 April 2024](#apr24)
  
 ## <a id="oct23"></a>Monthly Friday Session 6 October 2023
 
@@ -124,7 +126,7 @@ https://joinup.ec.europa.eu/collection/interoperability-test-bed-repository/solu
 Because of unexpected illness of the presenters of UAegean, we had to skip the topic on the ITB. This will be postponed to a later date.
 
 ## <a id="feb24"></a>Monthly Friday Session 2 February 2024
-Slides and recording will be shared through [NextCloud](https://nextcloud.ewc-consortium.eu/f/51019)
+Slides and recording are shared through [NextCloud](https://nextcloud.ewc-consortium.eu/f/51019)
 
 Agenda:
 * Information and demonstration of the Interoperability Testbed (ITB) by UAegean
@@ -134,6 +136,8 @@ https://joinup.ec.europa.eu/collection/interoperability-test-bed-repository/solu
 * EWC Wallet interoperability specifications (refinement of interfaces for alignment within EWC) by Lal/iGrant
 * Revisiting WIF (Wallet Interoperability Framework)
 
+## <a id="apr24"></a>Monthly Friday Session 26 April 2024
+Slides and recording will be shared through [NextCloud](https://nextcloud.ewc-consortium.eu/f/57928)
 
 # <a id="techtalk"></a>Friday-tech-talks
 All sessions on Fridays not being the first-of-the-month are a placeholder for an open space for anyone to discuss anything that’s currently on their mind(s) in an informal setting (preferably related to the technical elements of EWC). This meeting won’t be held to an agenda and will happen according to the people who show up. It is the responsibility of the people in the meeting to manage the results within the consortium if they need follow-up.
