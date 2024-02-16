@@ -134,6 +134,7 @@ Agenda:
 https://joinup.ec.europa.eu/collection/interoperability-test-bed-repository/solution/interoperability-test-bed/news/itb-support-uaegean-and-eudi-wallet-testing)
   * [Documentation and information for EWC](https://drive.google.com/drive/folders/1X8bz5yBWZoJYgW46W_4BLMqr2QwxIqu6)
 * EWC Wallet interoperability specifications (refinement of interfaces for alignment within EWC) by Lal/iGrant
+  * [https://github.com/EWC-consortium/eudi-wallet-rfcs](https://github.com/EWC-consortium/eudi-wallet-rfcs)
 * Revisiting WIF (Wallet Interoperability Framework)
 
 ## <a id="apr24"></a>Monthly Friday Session 26 April 2024
