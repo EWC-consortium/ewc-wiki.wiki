@@ -16,12 +16,20 @@ The results will be part of our Final Technical Report. We will list all operati
   * Please write a short motivation on this and share it with WP4 (upload it to [NextCloud](https://nextcloud.ewc-consortium.eu/f/187111)). You’ll also need to include this in your own report if you’re a Beneficiary
   * We will mention this in the final technical report
 
-## WHAT: This is an overview of what you need to do.
+## WHAT: Steps & Scope
+What you need to do: 
 1. Get your implementation ready (wallet-, verifying- and/or issuing-service, aligned to [EWC RFCs](https://github.com/EWC-consortium/eudi-wallet-rfcs), [Rulebooks and Data Schemas](https://github.com/EWC-consortium/eudi-wallet-rulebooks-and-schemas))
 2. Onboard to the EWC Trust List
 3. Integrate to the ITB
 4. Run the conformance tests
 5. Generate and upload the test reports 
+
+We have to wrap up our LSP and freeze the scope we work against. Over the last few months there have been biweekly updates to the ARF, the various standards and through the Implementing Acts. This will continue for the rest of this year, but EWC will end working on this in July.
+
+This is reflected in the [EWC RFCs](https://github.com/EWC-consortium/eudi-wallet-rfcs), which have been updated to a final v3 release:
+* Credential formats: IETF SD-JWT (Mandatory) and Optionally, W3C VC (JWT) and ISO 18013-5 (mdoc, mDL)
+* Data workflow spec: OpenID4VCI Draft 15 (ID2) and OpenID4VP Draft 23 (ID3)
+* DC APIs will be optional in v3.
 
 ## HOW: Detailed information 
 
