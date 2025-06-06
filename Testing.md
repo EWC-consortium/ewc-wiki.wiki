@@ -10,7 +10,8 @@ Details are provided in this e-mail and on [GitHub](https://github.com/EWC-conso
 
 The results will be part of our Final Technical Report. We will list all operational participants and their results. This will be evaluated by HADEA and it might affect your funding if you don’t provide the test results. It is allowed to fail the tests (see below).
 
-## WHO:	This will apply to all operational participants (Issuers, Verifiers and Wallets) that are part of WP2, WP3 and/or WP4
+## WHO:	All operational participants (Issuers, Verifiers and Wallets) 
+This will apply to all operational participants (Issuers, Verifiers and Wallets) that are part of WP2, WP3 and/or WP4
 * If you are NOT a wallet-provider, issuer or verifier, then this is not relevant to you.
 * If you planned to be a wallet-provider, issuer or verifier at the beginning of the project, but haven’t been able to set up services:
   * Please write a short motivation on this and share it with WP4 (upload it to [NextCloud](https://nextcloud.ewc-consortium.eu/f/187111)). You’ll also need to include this in your own report if you’re a Beneficiary
