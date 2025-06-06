@@ -1,6 +1,6 @@
 # Final Conformance Testing in EWC
 
-The project is nearing its end and we are going to wrap up our work. This means that we’re going to run full conformance testing on all implementations in EWC and report on their status. This e-mail gives you all the information on this.
+The project is nearing its end and we are going to wrap up our work. This means that we’re going to run full conformance testing on all implementations in EWC and report on their status. This page gives you all the information on this.
 
 **All participants that have worked on an implementation for wallets, issuing or verifying MUST perform conformance testing.**
 * Between 10 June and 18 July 2025
@@ -17,7 +17,7 @@ The results will be part of our Final Technical Report. We will list all operati
   * We will mention this in the final technical report
 
 ## WHAT: This is an overview of what you need to do.
-1. Get your implementation ready (wallet-, verifying- and/or issuing-service, aligned to [EWC RFCs](https://github.com/EWC-consortium/eudi-wallet-rfcs), [Rulebooks and Data Schemas](https://github.com/EWC-consortium/eudi-wallet-rulebooks-and-schemas)
+1. Get your implementation ready (wallet-, verifying- and/or issuing-service, aligned to [EWC RFCs](https://github.com/EWC-consortium/eudi-wallet-rfcs), [Rulebooks and Data Schemas](https://github.com/EWC-consortium/eudi-wallet-rulebooks-and-schemas))
 2. Onboard to the EWC Trust List
 3. Integrate to the ITB
 4. Run the conformance tests
