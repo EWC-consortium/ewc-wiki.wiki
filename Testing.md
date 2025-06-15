@@ -87,6 +87,9 @@ Verifiers (your service MUST be compliant to [RFC002](https://github.com/EWC-con
 ### 4 Run the conformance tests
 In the ITB there is a conformance test suite “EWC RFC v3”. This is the minimum test suite you need to run. You can also run other tests if you want to. 
 
+Because the ITB is wallet-centric, only the wallets can run full testing. If you're an issuer/verifier with no wallet-capabilities (on issuing or verifying), then test your service against 1 conformant wallet. A list of v3-conformant wallets can be found on the [readme page of the EWC RFCs](https://github.com/EWC-consortium/eudi-wallet-rfcs).
+We will later on test all available conformant wallets against your service for full reports. 
+
 ### 5 Generate and upload the test reports
 The ITB allows you to generate PDF test reports. Please do so for all tests you run, but at least for the conformance test suite (EWC RFC v3).
 * Upload the test reports to [NextCloud](https://nextcloud.ewc-consortium.eu/f/187111) (create a folder for your company and put them in there).
